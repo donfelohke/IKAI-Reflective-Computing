@@ -12,6 +12,17 @@ Start with the shared, technology-neutral foundations before selecting an implem
 
 These are shared research foundations, not a mandated framework or implementation stack. Basics are introductory knowledge; fundamentals are governing principles; primitives are composable building blocks; foundations are shared models and rules.
 
+## Compute Mirror research · 26 December 2026
+
+- [Compute Mirror — Master Research Dossier](IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md) — passive-first doctrine, A/B/C optical architectures, research questions and MK1 direction.
+- [ADR — M1 and Compute Mirror reconciliation](IKAI-COMPUTE-MIRROR-ADR-RECONCILIATION-WITH-M1-2026-12-26.md) — preserves earlier M1 records while clarifying current research direction.
+- [Optical Architectures](IKAI-COMPUTE-MIRROR-OPTICAL-ARCHITECTURES-2026-12-26.md) — mirror-surface, reflected-scene and surrounding-space output paths.
+- [Camera, Projection and Calibration](IKAI-COMPUTE-MIRROR-CAMERA-PROJECTION-DOSSIER-2026-12-26.md) — calibration methods, device criteria and measurement.
+- [MK1 Preliminary Bench Specification](IKAI-COMPUTE-MIRROR-MK1-SPECIFICATION-2026-12-26.md) — proposed first demonstrator scope and acceptance criteria.
+- [Experimental Protocol and Test Matrix](IKAI-COMPUTE-MIRROR-EXPERIMENTAL-PROTOCOL-2026-12-26.md) — proposed repeatable tests and evidence controls.
+
+**Maturity:** RESEARCH / WORK IN PROGRESS. These records do not claim an assembled optical system, calibrated pipeline, validated accuracy, participant study or released product.
+
 ## Public copy and presentation · 23 December 2026
 
 - [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, evidence, maturity labels, accessibility and publication review.

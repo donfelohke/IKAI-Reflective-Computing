@@ -38,6 +38,29 @@ Establish the shared concepts required to reason consistently across IKAI progra
 3. How do lighting, luminance, contrast, colour, viewing angle, distortion, heat, safety and serviceability compare?
 4. Can the task be served better by a physical object, printed reference or conventional display?
 
+### P2 — Passive-first Compute Mirror
+
+**Governing operation:** CLASSIC passive reflection must remain fully usable with all digital power physically disconnected. Optional digital operation is additive, independently controllable and must never make the classic mirror dependent on compute.
+
+The research distinguishes three optical-output architectures:
+
+- **A — Mirror-surface output:** digital light is coupled into or emitted at the mirror surface. Investigate reflectance/transmission trade-offs, haze, ghosting, viewing angle, brightness, optical efficiency, heat and safety.
+- **B — Reflected-scene / virtual-image output:** the mirror reflects a separately generated image or optical scene. Investigate virtual-image geometry, eye-box, focus, parallax, aberration and alignment.
+- **C — Surrounding-space projection:** a projector illuminates a nearby surface or environment while the mirror remains passive. This is the proposed first demonstrator path because it isolates projection research from mirror-surface integration; it does not validate A or B.
+
+Core questions:
+1. What physical mirror construction preserves the best passive baseline for the intended use?
+2. Which optical output architecture produces a useful result without compromising CLASSIC operation?
+3. Which camera/projector calibration method applies to the actual bench geometry?
+4. How do reflectance, transmission, haze, distortion, spectral response, luminance, ambient light, thermal drift and viewing geometry affect performance?
+5. What can be measured with synthetic targets and non-person scenes before any participant-facing experiment?
+6. Which physical interlocks and power-isolation arrangements make digital-off behaviour unambiguous?
+7. What is the smallest experiment that can falsify the current architecture hypothesis?
+
+**Research records:** [Master dossier](IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md), [optical architectures](IKAI-COMPUTE-MIRROR-OPTICAL-ARCHITECTURES-2026-12-26.md), [camera/projector calibration](IKAI-COMPUTE-MIRROR-CAMERA-PROJECTION-DOSSIER-2026-12-26.md), [MK1 preliminary specification](IKAI-COMPUTE-MIRROR-MK1-SPECIFICATION-2026-12-26.md), [experimental protocol](IKAI-COMPUTE-MIRROR-EXPERIMENTAL-PROTOCOL-2026-12-26.md) and [M1 reconciliation ADR](IKAI-COMPUTE-MIRROR-ADR-RECONCILIATION-WITH-M1-2026-12-26.md).
+
+**Maturity:** RESEARCH / WORK IN PROGRESS. Architecture C is a proposed demonstrator path, not a validated prototype. No procurement, assembly, calibration accuracy, tracking performance or participant study is claimed. Preserve earlier M1 records as historical research; do not silently rewrite them.
+
 ### P3 — Sovereign systems and spatial computation (WARENA-grounded)
 1. Which Linux-native device, media, graphics and networking interfaces meet the requirements?
 2. What compute, power, storage and thermal envelope is actually necessary?
