@@ -25,11 +25,11 @@ These are shared research foundations, not a mandated framework or implementatio
 
 ## Communication doctrine and local application · 27 December 2026
 
-- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
+- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
 - [IKAI Communication Doctrine Application](COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) — applies the shared standard to this repository's purpose, audiences, evidence, local constraints and acceptance checks.
 - Existing dated copy, editorial, design and technical-writing records remain available as source history and specialist guidance; consult their stated status and authority. The shared doctrine does not silently ratify a proposal or replace local source-of-truth documents.
 ## Cross-project systems and movement research · 24 December 2026
-- [FELOH Master Systems, Research and Programme Synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md) — shared architecture for WARENA, IKAI, GENJE, Kinetography Lab, XR and MAVERIK; IKAI remains authoritative for reflective-computing design and participant safeguards.
+- [FELOH Master Systems, Research and Programme Synthesis](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md) — shared architecture for WARENA, IKAI, GENJE, Kinetography Lab, XR and MAVERIK; IKAI remains authoritative for reflective-computing design and participant safeguards.
 
 ## Reflective Spatial Interface architecture · 14 December 2026
 
@@ -38,7 +38,7 @@ These are shared research foundations, not a mandated framework or implementatio
 
 ## Portfolio ownership and authority · 21 December 2026
 
-The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
+The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
 
 
 - [IKAI Reflective Spatial Interface (RSI) Architecture](IKAI-REFLECTIVE-SPATIAL-INTERFACE-ARCHITECTURE-2026-12-14.md) — proposed device-independent model for physical, mirror, reflected, sensor, virtual and optical coordinate frames; service contracts, privacy, data ownership and validation gates. RESEARCH / CONCEPT; no prototype or participant sensing claimed.
@@ -62,15 +62,15 @@ IKAI is reflective-computing research and work in progress. This index routes re
 - [M1 optical and display bench addendum](IKAI-M1-OPTICAL-AND-DISPLAY-BENCH-ADDENDUM-2026-11-24.md).
 - [Reflection± — Light In, Light Out, Compute](REFLECTION-PLUS-MINUS-LIGHT-IN-LIGHT-OUT-COMPUTE-RESEARCH-2026-11-21.md).
 - [Real-time bidirectional I/O and mirror systems](IKAI-REALTIME-BIDIRECTIONAL-IO-AND-MIRROR-SYSTEMS-2026-11-22.md) — updated with current V4L2, DMA-BUF, DRM/KMS, PipeWire and OpenXR interface contracts.
-- [WARENA — Real-time bidirectional I/O standards update](https://github.com/donfelohke/WARENA/blob/main/docs/research/REALTIME-BIDIRECTIONAL-IO-REFERENCE-UPDATE-2026-11-27.md) — shared Linux media-system integration and validation reference.
+- [WARENA — Real-time bidirectional I/O standards update](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/REALTIME-BIDIRECTIONAL-IO-REFERENCE-UPDATE-2026-11-27.md) — shared Linux media-system integration and validation reference.
 
 ## African history, knowledge and reflective futures
-- [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared evidence-led history of intellectual traditions, medicine, technology, cities, trade, ecology and cartography.
-- [Oruka — Sage Philosophy primary texts and critical debates](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — philosophical authorship, dialogue, gender critique and translation.
-- [Women and epistemic authority](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/WOMEN-EPISTEMIC-AUTHORITY-AND-SAGE-PHILOSOPHY-2026-12-02.md) — gender-aware research and knowledge-governance implications.
-- [Oral history, translation and knowledge governance method](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/RESEARCH-METHOD-ORAL-HISTORY-TRANSLATION-AND-KNOWLEDGE-GOVERNANCE-2026-12-02.md) — consent, participant authority, translation and access safeguards.
-- [Turkana intellectual history and living knowledge](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — oral history, situated knowledge and consent-first documentation.
-- [African deep-time population evidence update](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/AFRICAN-DEEP-TIME-POPULATION-EVIDENCE-UPDATE-TAKARKORI-SOUTHERN-AFRICA-2026-12-02.md) — genetic evidence with explicit limits on identity and inference.
+- [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/Black-Afrika/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared evidence-led history of intellectual traditions, medicine, technology, cities, trade, ecology and cartography.
+- [Oruka — Sage Philosophy primary texts and critical debates](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — philosophical authorship, dialogue, gender critique and translation.
+- [Women and epistemic authority](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/WOMEN-EPISTEMIC-AUTHORITY-AND-SAGE-PHILOSOPHY-2026-12-02.md) — gender-aware research and knowledge-governance implications.
+- [Oral history, translation and knowledge governance method](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/RESEARCH-METHOD-ORAL-HISTORY-TRANSLATION-AND-KNOWLEDGE-GOVERNANCE-2026-12-02.md) — consent, participant authority, translation and access safeguards.
+- [Turkana intellectual history and living knowledge](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — oral history, situated knowledge and consent-first documentation.
+- [African deep-time population evidence update](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/AFRICAN-DEEP-TIME-POPULATION-EVIDENCE-UPDATE-TAKARKORI-SOUTHERN-AFRICA-2026-12-02.md) — genetic evidence with explicit limits on identity and inference.
 - [Black Hinterland — Existence, Knowledge Governance and Reflective Futures](BLACK-HINTERLAND-EXISTENCE-KNOWLEDGE-AND-REFLECTIVE-FUTURES-2026-11-22.md) — IKAI's bounded analysis of situated knowledge, participant authority and reflection.
 
 The FELOH Corpus owns the shared historical framework; IKAI owns only its reflective-computing and knowledge-governance interpretation. No historical tradition is treated as a precursor to digital computing.
@@ -85,49 +85,49 @@ The FELOH Corpus owns the shared historical framework; IKAI owns only its reflec
 
 The repositories have distinct authority and responsibilities; IKAI integrates research across practices without becoming a separate business or transaction channel.
 
-- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared canon, governance, evidence and provenance.
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — ROOT enterprise and sole transaction interface.
-- [WARENA](https://github.com/donfelohke/WARENA) — CAPABILITY infrastructure and systems engineering.
-- [GENJE](https://github.com/donfelohke/Genje) — EXPRESSION and embodied creative practice.
+- [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared canon, governance, evidence and provenance.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — ROOT enterprise and sole transaction interface.
+- [WARENA](https://github.com/donfelohke/WARENA-Digital) — CAPABILITY infrastructure and systems engineering.
+- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — EXPRESSION and embodied creative practice.
 
 ## Consciousness, perception and embodied experience — 2026-11-29
 
-IKAI's bounded contribution concerns researchable questions about perception, attention, memory, interoception and embodied cognition. The shared FELOH Corpus [50-claim evidence review](https://github.com/donfelohke/feloh-corpus/blob/main/docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) records wider historical, physiological, metaphysical and institutional propositions. Spiritual and metaphysical propositions remain attributed interpretations, not established physical mechanisms or IKAI engineering requirements.
+IKAI's bounded contribution concerns researchable questions about perception, attention, memory, interoception and embodied cognition. The shared FELOH Corpus [50-claim evidence review](https://github.com/donfelohke/Black-Afrika/blob/main/docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) records wider historical, physiological, metaphysical and institutional propositions. Spiritual and metaphysical propositions remain attributed interpretations, not established physical mechanisms or IKAI engineering requirements.
 
 IKAI is a Turkana female name meaning “home”; this is the founder-provided naming context. Guiding principle: **a mirror, not a judge.** No identification, ranking, diagnosis, covert monitoring or hidden profiling. **ONLY NAKEBUSEN TRANSACTS.**
 
 ## Cooperative, federated and embodied systems — 2026-11-27
 
-- [Cross-domain synthesis in FELOH Corpus](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — IKAI's boundary within local-first cooperative infrastructure, spatial interaction, reflective interfaces and participant authority. IKAI's mirror, optical and privacy records remain the specialist sources of record.
+- [Cross-domain synthesis in FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — IKAI's boundary within local-first cooperative infrastructure, spatial interaction, reflective interfaces and participant authority. IKAI's mirror, optical and privacy records remain the specialist sources of record.
 
 ## Portfolio-wide quality standard
 
-- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
+- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
 
 ## Quality and assurance
 
 - [Project-specific quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements for this repository.
 
 ## Portfolio technology programme · 6 December 2026
-- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — IKAI's reflective-computing capabilities, candidate interfaces, privacy boundaries and evidence gates.
+- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — IKAI's reflective-computing capabilities, candidate interfaces, privacy boundaries and evidence gates.
 
 ## Portfolio technology boundary · 6 December 2026
-- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit/capability map. IKAI remains reflective-computing R&D / WIP; this repository owns its protocols, privacy boundaries and engineering evidence.
+- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit/capability map. IKAI remains reflective-computing R&D / WIP; this repository owns its protocols, privacy boundaries and engineering evidence.
 
 
 ## Convergence research and portfolio reconciliation · 24 December 2026
 
 - [IKAI — NAKEBUSEN + WARENA Convergence Research Programme](IKAI-NAKEBUSEN-WARENA-CONVERGENCE-RESEARCH-PROGRAMME-2026-12-24.md) — practice-led research, technical traceability, experiment gates and authority boundaries.
-- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — shared evidence routing and cross-project integration register.
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — shared evidence routing and cross-project integration register.
 
 The convergence proposition is an integration of domains and capabilities, not a merger, separate commercial venture or transaction channel. NAKEBUSEN remains the sole transaction authority; WARENA supplies engineering capability; IKAI integrates and evaluates; GENJE remains independent creative practice.
 
 
 ## Cross-portfolio research reconciliation · 24 December 2026
 
-- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-2026-12-24.md) — current shared evidence routing and repository/PR disposition.
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-2026-12-24.md) — current shared evidence routing and repository/PR disposition.
 - [OpenXR Spatial Interaction and Participant Authority](IKAI-OPENXR-SPATIAL-INTERACTION-AND-PARTICIPANT-AUTHORITY-2026-12-24.md) — updated with platform-scoped AOSP permission semantics, Khronos runtime conformance inventory and Monado support limits.
 
 ## FELOH master architecture baseline · 26 December 2026
 
-- [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for FELOH identity and domain boundaries, research scope, technical foundations, sovereignty, evidence, ethics, rights and the GitHub transformation sequence. This is a working architecture and discovery consolidation, not a ratified charter or proof of implementation. Each repository remains authoritative for its specialist work.
+- [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for FELOH identity and domain boundaries, research scope, technical foundations, sovereignty, evidence, ethics, rights and the GitHub transformation sequence. This is a working architecture and discovery consolidation, not a ratified charter or proof of implementation. Each repository remains authoritative for its specialist work.
