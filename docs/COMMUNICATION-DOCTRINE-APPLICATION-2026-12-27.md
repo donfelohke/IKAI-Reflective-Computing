@@ -27,3 +27,8 @@ This is an owner-approved working application of the 29 December 2026 SHOW, DON'
 Participant agency, privacy, uncertainty and maturity must remain explicit in all research communication.
 
 The shared doctrine governs communication principles; specialist records govern the underlying truth. Update this application when the local source of truth or approved operating boundary changes.
+
+
+## Six-discipline application
+
+This repository applies the six disciplines as research communication, not product marketing: Designcopy makes research models and boundaries understandable; Techcopy explains compute, optics, sensing and system interfaces with explicit scope; Webcopy routes readers to questions, protocols and evidence; Adcopy must not present IKAI as a released product or commercial offer; Brandcopy preserves “A mirror, not a judge” and IKAI's research/integration role; Creative copy may frame documented human practice or collaboration without claiming the system authors or judges people. Technical communication, UX microcopy and research communication remain cross-cutting modes. No biometric authority, diagnosis, appearance scoring or cloud-dependent personal data claims.
