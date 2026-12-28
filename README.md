@@ -60,10 +60,10 @@ IKAI is not a medical device, diagnostic system, surveillance product or autonom
 
 ## Related repositories
 
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — GRACE / ROOT; sole transaction interface.
-- [WARENA](https://github.com/donfelohke/WARENA) — GRIT / CAPABILITY; systems engineering and infrastructure.
-- [GENJE](https://github.com/donfelohke/Genje) — EXPRESSION; independent creative practice.
-- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared governance, evidence and provenance.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — GRACE / ROOT; sole transaction interface.
+- [WARENA](https://github.com/donfelohke/WARENA-Digital) — GRIT / CAPABILITY; systems engineering and infrastructure.
+- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — EXPRESSION; independent creative practice.
+- [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared governance, evidence and provenance.
 
 ---
 
@@ -79,9 +79,14 @@ The canonical cross-repository ownership map, public presentation, audience jour
 
 ## Public copy and editorial standard
 
-This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use research-led language that states the question, architecture, method, privacy model, validation criteria and maturity. Preserve “A mirror, not a judge”. Never imply face identification, biometric authority, diagnosis, emotion scoring, covert surveillance or product release. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
-- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — shared guidance for functional eyecandy, technical proof, web journeys and evidence-based campaigns; proposed; non-binding until separately ratified.
+This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use research-led language that states the question, architecture, method, privacy model, validation criteria and maturity. Preserve “A mirror, not a judge”. Never imply face identification, biometric authority, diagnosis, emotion scoring, covert surveillance or product release. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
+- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — shared guidance for functional eyecandy, technical proof, web journeys and evidence-based campaigns; proposed; non-binding until separately ratified.
 
 ## Communication standard
 
-This repository applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). Shared principles govern clarity, audience, voice, evidence, maturity and accessibility; this repository remains authoritative for its specialist facts and implementation. See the [documentation index](docs/README.md) for current records.
+This repository applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). Shared principles govern clarity, audience, voice, evidence, maturity and accessibility; this repository remains authoritative for its specialist facts and implementation. See the [documentation index](docs/README.md) for current records.
+
+
+## SHOW, DON'T TELL — evidence in practice
+
+Show research questions, architecture alternatives, experimental protocols, measurements, privacy controls and limitations. A mirror is not a judge. Do not imply a completed prototype, validated sensing pipeline, biometric authority or product release without evidence.
