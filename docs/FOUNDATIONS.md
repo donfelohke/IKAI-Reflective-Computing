@@ -70,7 +70,7 @@ Sensing is optional, visible, purpose-limited and stoppable. Minimise data; ephe
 
 ## 6. Technology-policy precedence
 
-This document must be read subject to the [WARENA Technology Constitution](https://github.com/donfelohke/WARENA/blob/main/docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) and [FELOH Corpus technology policy](https://github.com/donfelohke/feloh-corpus/blob/main/docs/technology-policy-2026-11-17.md). JavaScript is prohibited as a language, runtime, framework or dependency; web technologies are excluded as WARENA/IKAI application and runtime architecture. Prefer native, libre, local-first and user-controlled interfaces. Candidate tools listed in research do not become approved dependencies merely by appearing here. Historical descriptions remain historical; apply this policy to current and future decisions.
+This document must be read subject to the [WARENA Technology Constitution](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) and [FELOH Corpus technology policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/technology-policy-2026-11-17.md). JavaScript is prohibited as a language, runtime, framework or dependency; web technologies are excluded as WARENA/IKAI application and runtime architecture. Prefer native, libre, local-first and user-controlled interfaces. Candidate tools listed in research do not become approved dependencies merely by appearing here. Historical descriptions remain historical; apply this policy to current and future decisions.
 
 ## 7. Programme relationship
 
