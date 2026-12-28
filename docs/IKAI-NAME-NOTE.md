@@ -10,4 +10,4 @@ The idea of home informs the research: belonging, reflection, embodiment, memory
 
 **Boundary:** IKAI remains research / work in progress, not a released product or commercial interface. Commercial enquiries route through NAKEBUSEN.
 
-Technology policy: follow the [IKAI identity and native technology boundary](IDENTITY-AND-NATIVE-TECHNOLOGY-BOUNDARY-2026-11-17.md) and the [WARENA Technology Constitution](https://github.com/donfelohke/WARENA/blob/main/docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md).
+Technology policy: follow the [IKAI identity and native technology boundary](IDENTITY-AND-NATIVE-TECHNOLOGY-BOUNDARY-2026-11-17.md) and the [WARENA Technology Constitution](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md).
