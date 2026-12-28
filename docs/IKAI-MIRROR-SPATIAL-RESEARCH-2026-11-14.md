@@ -98,12 +98,12 @@ For each candidate or experiment record:
 - **FELOH Corpus** owns shared governance, provenance and evidence labels.
 - **NAKEBUSEN** remains the sole commercial interface; this research does not create a product or booking channel.
 
-See the [cross-project research landscape](https://github.com/donfelohke/feloh-corpus/blob/main/research/ikai-mirror-spatial-computing-landscape-2026-11-14.md).
+See the [cross-project research landscape](https://github.com/donfelohke/Black-Afrika/blob/main/research/ikai-mirror-spatial-computing-landscape-2026-11-14.md).
 
 
 ## Current technology-policy precedence — 2026-11-17
 
-This document must be read subject to the current [WARENA Technology Constitution](https://github.com/donfelohke/WARENA/blob/main/docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) and [FELOH Corpus technology policy](https://github.com/donfelohke/feloh-corpus/blob/main/docs/technology-policy-2026-11-17.md). JavaScript is prohibited as a language, runtime, framework or dependency; web technologies are excluded as WARENA/IKAI application and runtime architecture. Prefer native, libre, local-first and user-controlled interfaces. Candidate tools listed in this document do not become approved dependencies merely by appearing here. Historical descriptions remain historical; apply this policy to current and future decisions.
+This document must be read subject to the current [WARENA Technology Constitution](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) and [FELOH Corpus technology policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/technology-policy-2026-11-17.md). JavaScript is prohibited as a language, runtime, framework or dependency; web technologies are excluded as WARENA/IKAI application and runtime architecture. Prefer native, libre, local-first and user-controlled interfaces. Candidate tools listed in this document do not become approved dependencies merely by appearing here. Historical descriptions remain historical; apply this policy to current and future decisions.
 
 
 ## Source and architecture clarification — 2026-11-20
@@ -129,7 +129,7 @@ Treat MAVERIK and DEVA3 as complementary research layers:
 - DEVA3 informs shared/distributed environment state, object behaviour and participant-specific views/synchronization.
 - A faithful claim about exact historical integration, release pairing or source-level interoperability requires primary source archaeology.
 
-WARENA's proposed architecture extracts these design principles; it does not claim a port or implementation. The canonical infrastructure comparison and modern interface boundaries are documented in [WARENA's Desktop, Spatial Computing, Immersive XR & Opt-in Intelligence Architecture (2026-11-20)](https://github.com/donfelohke/WARENA/blob/main/docs/SPATIAL-COMPUTING-XR-AI-ARCHITECTURE-2026-11-20.md).
+WARENA's proposed architecture extracts these design principles; it does not claim a port or implementation. The canonical infrastructure comparison and modern interface boundaries are documented in [WARENA's Desktop, Spatial Computing, Immersive XR & Opt-in Intelligence Architecture (2026-11-20)](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/SPATIAL-COMPUTING-XR-AI-ARCHITECTURE-2026-11-20.md).
 
 ### Source records
 
