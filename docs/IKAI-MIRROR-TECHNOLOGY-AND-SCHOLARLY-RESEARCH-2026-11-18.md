@@ -275,6 +275,8 @@ The particularly important combination is the 2023 *Reflected Reality* work and 
 
 ## 10. Cross-project ownership
 
+**Current practice mapping:** GRACE · NAKEBUSEN; GRIT · WARENA; GLORY · GENJE. IKAI is reflective-computing research, not a fourth practice. The role descriptions below refer to specialist responsibilities, not replacement identities.
+
 - **WARENA** — compute, graphics/runtime, hardware, Guix, reproducibility.
 - **GENJE** — creative and movement practice, choreography, embodied expression.
 - **FELOH Corpus** — shared governance, provenance and evidence labels.
