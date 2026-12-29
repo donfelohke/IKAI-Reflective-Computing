@@ -1,3 +1,5 @@
+> **Current authority notice · 29 December 2026:** This dated alignment note is retained as a research snapshot. The current shared identity, role-boundary and metadata authority is the [FELOH Canonical Dictionary & Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md). Its GRACE · GRIT · GLORY mapping remains applicable; consult the current source for repository identities and About descriptions.
+
 # IKAI — Canonical Alignment Addendum · 27 November 2026
 
 **IKAI · MIRROR · Reflective Computing**  
