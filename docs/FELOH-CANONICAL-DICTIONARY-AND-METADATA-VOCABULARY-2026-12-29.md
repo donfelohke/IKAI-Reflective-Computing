@@ -3,7 +3,9 @@
 **Canonical date:** 29 December 2026  
 **Status:** Owner-approved working dictionary and cross-repository vocabulary baseline.  
 **Authority:** FELOH Corpus, repository `donfelohke/Black-Afrika`.  
+
 **Local copy:** Controlled mirror for this repository; the Black-Afrika copy is the master.  
+
 **Applies to:** All eight canonical repositories, the seven-page FELOH public website, GitHub metadata, README files, documentation, research, interfaces, creative work and future public communications.
 
 This dictionary is the shared lexical and metadata contract for the FELOH ecosystem. It is not a substitute for specialist source records, operational policies, legal review, cultural or linguistic validation, or project-specific evidence. Specialist repositories remain authoritative for their own facts, implementation and release state.
@@ -24,7 +26,13 @@ The five specialist repository identities and their canonical domain categories 
 
 ### Canonical repository domain categories & statements
 
-The following four domain categories and statements are owner-supplied canonical copy. Reproduce them verbatim wherever the repository domain is described; do not paraphrase them into the GitHub About descriptions.
+The following five domain categories and statements are owner-supplied canonical copy. Reproduce them verbatim wherever the repository domain is described; do not paraphrase them into the GitHub About descriptions.
+
+### 01 · Black-Afrika
+
+**Category:** Research & Knowledge Preservation
+
+**Canonical domain statement:** Researching, recovering & documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems & contributions to humanity — from human origins to our multiplanetary cosmic future.
 
 ### 02 · WARENA-Digital
 
@@ -156,7 +164,7 @@ Topics and homepage values above are canonical proposals; verify the actual GitH
 | **GLORY** | Practice principle embodied by GENJE. | Generic motivational copy |
 | **GENJE** | Genge-rooted digital arts, research and creative expression. Founder interpretation: GENJE = GREATNESS. | An assertion of linguistic consensus or a separate checkout |
 | **GENJENESS** | Expressive extension associated with GENJE and founder identity. | A technical standard |
-| **GENJE ZA WARENA** | Canonical expression connecting GENJE's creative practice with WARENA's technical practice. | GENJE WORKS; retired alternative, not a preferred name |
+| **GENJE ZA WARENA** | Preferred expression connecting GENJE's creative practice with WARENA's technical practice. | GENJE WORKS is retired and must not be used as the preferred name |
 | **ROOT** | Functional descriptor for grounded human practice, especially the NAKEBUSEN context. | A replacement for the canonical **GRACE · NAKEBUSEN** identity |
 | **CAPABILITY** | Functional descriptor for enabling technical capability, especially WARENA engineering. | A replacement for the canonical **GRIT · WARENA** identity |
 | **INTEGRATION** | Functional descriptor for IKAI's research relationship between human practice and technical capability. | A fourth FELOH practice or a commercial venture |
@@ -291,7 +299,7 @@ Use the following current service names and prices exactly:
 
 | Prefer | Avoid / qualify |
 |---|---|
-| **GENJE ZA WARENA** | GENJE WORKS is a retired alternative, not the preferred expression |
+| **GENJE ZA WARENA** | Preferred expression; GENJE WORKS is retired |
 | **WARENA** / **Warena** | Warna is a misspelling and must not be used |
 | **Black-Afrika** repository / **FELOH Corpus** project | `feloh-corpus` or `FELOH-Corpus` repo slug |
 | **ONLY NAKEBUSEN TRANSACTS** | Implying WARENA, GENJE, IKAI or Gallery has its own checkout |
@@ -345,8 +353,3 @@ Any change to a canonical name, repository slug, role boundary, acronym expansio
 **ROOTED · SOVEREIGN · OPEN**  
 **GRACE · GRIT · GLORY**  
 **ONLY NAKEBUSEN TRANSACTS.**
-
-## Founder identity authority
-
-> **Identity supersession — 29 December 2026:** Use **F3L0H** as the single public founder identity. **@donfelohke** is the account handle; **#HisGenjeness** is the expressive signature. Older founder names and lockups below are historical only and must not be reused in current public copy. See the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md).
-
