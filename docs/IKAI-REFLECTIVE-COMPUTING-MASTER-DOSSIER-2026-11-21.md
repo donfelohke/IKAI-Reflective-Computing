@@ -1,3 +1,5 @@
+> **Shared identity authority notice · 29 December 2026:** This dossier remains an IKAI specialist research record. Its functional descriptors (ROOT, CAPABILITY, INTEGRATION and EXPRESSION) do not replace the current shared practice mapping: GRACE · NAKEBUSEN, GRIT · WARENA, GLORY · GENJE. The current shared identity and repository metadata authority is the [FELOH Canonical Dictionary & Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md). Technical and research evidence in this dossier remains subject to IKAI's specialist authority and later evidence records.
+
 # IKAI — Reflective Computing Master Research Dossier
 
 **Date:** 21 November 2026  
