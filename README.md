@@ -81,7 +81,7 @@ IKAI is not a medical device, diagnostic system, surveillance product or autonom
 
 ---
 
-**IKAI · INTEGRATION · REFLECTIVE COMPUTING**
+**IKAI · REFLECTIVE COMPUTING · RESEARCH**
 
 ## Portfolio operating guide
 
