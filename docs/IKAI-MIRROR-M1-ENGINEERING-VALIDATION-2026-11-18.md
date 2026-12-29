@@ -1,5 +1,7 @@
 # IKAI Mirror M1 — Engineering Validation Specification
 
+> **Ecosystem identity · 29 December 2026:** IKAI is reflective-computing research, not a fourth practice. The current practice triad is **GRACE · NAKEBUSEN**, **GRIT · WARENA**, and **GLORY · GENJE**. “MIRROR” describes a research theme and possible embodiment, not a replacement practice identity. **ONLY NAKEBUSEN TRANSACTS.**
+
 **Date:** 18 November 2026  
 **Status:** RESEARCH / PROPOSED VALIDATION PLAN  
 **Authority:** IKAI owns participant-facing requirements; WARENA evaluates enabling infrastructure; FELOH Corpus governs shared evidence and provenance.  
