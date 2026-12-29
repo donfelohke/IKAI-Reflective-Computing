@@ -1,3 +1,5 @@
+> **Historical architecture snapshot — superseded for current identity and practice mapping on 29 December 2026.** This dated note records the earlier four-domain model. The current shared architecture has three practices — **GRACE · NAKEBUSEN**, **GRIT · WARENA**, **GLORY · GENJE** — with IKAI as reflective-computing research and FELOH Corpus/Gallery as supporting governance functions. Consult the [current FELOH Canonical Dictionary & Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md). Historical research context below is retained, not silently rewritten.
+
 # IKAI alignment — F3L0H Master Corpus
 
 **Date:** 20 November 2026  
