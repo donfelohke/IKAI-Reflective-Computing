@@ -29,10 +29,10 @@
 - [NVIDIA XR AI Architecture Comparative Study (2026-11-18)](NVIDIA-XR-AI-ARCHITECTURE-COMPARATIVE-STUDY-2026-11-18.md)
 
 ### African history, knowledge and reflective futures
-- [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared historical source framework.
-- [Oruka — primary texts and critical debates](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — philosophical authorship, dialogic method, gender and translation critique.
-- [Turkana intellectual history and living knowledge](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — situated knowledge, oral memory and community-governed documentation.
-- [African deep-time population evidence update](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/AFRICAN-DEEP-TIME-POPULATION-EVIDENCE-UPDATE-TAKARKORI-SOUTHERN-AFRICA-2026-12-02.md) — population evidence with explicit limits on genetic inference.
+- [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/Black-Afrika/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — shared historical source framework.
+- [Oruka — primary texts and critical debates](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — philosophical authorship, dialogic method, gender and translation critique.
+- [Turkana intellectual history and living knowledge](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — situated knowledge, oral memory and community-governed documentation.
+- [African deep-time population evidence update](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/AFRICAN-DEEP-TIME-POPULATION-EVIDENCE-UPDATE-TAKARKORI-SOUTHERN-AFRICA-2026-12-02.md) — population evidence with explicit limits on genetic inference.
 - [Black Hinterland — Existence, Knowledge Governance and Reflective Futures](BLACK-HINTERLAND-EXISTENCE-KNOWLEDGE-AND-REFLECTIVE-FUTURES-2026-11-22.md) — IKAI-specific research boundary and participant-authority implications.
 
 ### Identity, foundations and context
@@ -49,8 +49,8 @@
 - [Privacy Model](privacy-model.md)
 - [Research Evidence and Release Criteria](research-evidence-and-release-criteria.md)
 - [Stewardship](STEWARDSHIP.md)
-- [Repository governance](https://github.com/donfelohke/Ikai/blob/main/GOVERNANCE.md)
-- [Security policy](https://github.com/donfelohke/Ikai/blob/main/SECURITY.md)
+- [Repository governance](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/GOVERNANCE.md)
+- [Security policy](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/SECURITY.md)
 
 ## Reading paths
 
@@ -70,7 +70,7 @@ For every experiment, record the question, status/date, source commit, hardware/
 
 ## Consciousness, perception and embodied experience — 2026-11-29
 
-IKAI's bounded contribution concerns researchable questions about perception, attention, memory, interoception and embodied cognition. The shared FELOH Corpus [50-claim evidence review](https://github.com/donfelohke/feloh-corpus/blob/main/docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) records wider historical, physiological, metaphysical and institutional propositions. Spiritual and metaphysical propositions remain attributed interpretations, not established physical mechanisms or IKAI engineering requirements.
+IKAI's bounded contribution concerns researchable questions about perception, attention, memory, interoception and embodied cognition. The shared FELOH Corpus [50-claim evidence review](https://github.com/donfelohke/Black-Afrika/blob/main/docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) records wider historical, physiological, metaphysical and institutional propositions. Spiritual and metaphysical propositions remain attributed interpretations, not established physical mechanisms or IKAI engineering requirements.
 
 - Investigate perception, attention, memory, interoception and embodied cognition through appropriate scholarship and participant-governed methods.
 - Do not treat ether, universal consciousness, spiritual frequencies, loosh or reincarnation claims as established physical mechanisms or software requirements.
@@ -89,7 +89,7 @@ IKAI's bounded contribution concerns researchable questions about perception, at
 ## African history, knowledge and reflective futures
 
 - [Black Hinterland — Existence, Knowledge Governance and Reflective Futures (2026-11-22)](../docs/BLACK-HINTERLAND-EXISTENCE-KNOWLEDGE-AND-REFLECTIVE-FUTURES-2026-11-22.md) — IKAI's bounded contribution on situated intellectual traditions, personhood, reflection, participant authority and knowledge governance.
-- Shared historical framework: [FELOH Corpus master dossier](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md).
+- Shared historical framework: [FELOH Corpus master dossier](https://github.com/donfelohke/Black-Afrika/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md).
 
 
 ## Current research alignment — 2026-11-22
@@ -108,4 +108,4 @@ See [IKAI reflective systems update](ECOSYSTEM-UPDATE-2026-11-22.md) for the REF
 
 ## Cooperative and federated computing — 2026-11-27
 
-- [Cross-domain cooperative/federated computing synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — shared architecture and project boundaries. For IKAI-specific implications, retain [Local-first cooperative infrastructure implications](research/IKAI-LOCAL-FIRST-COOPERATIVE-INFRASTRUCTURE-IMPLICATIONS-2026-11-23.md) as the detailed research record.
+- [Cross-domain cooperative/federated computing synthesis](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — shared architecture and project boundaries. For IKAI-specific implications, retain [Local-first cooperative infrastructure implications](research/IKAI-LOCAL-FIRST-COOPERATIVE-INFRASTRUCTURE-IMPLICATIONS-2026-11-23.md) as the detailed research record.
