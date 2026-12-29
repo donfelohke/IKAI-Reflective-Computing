@@ -6,7 +6,7 @@
 
 **The existing IKAI repository and Portal structure are accepted as-is. Do not reorganise, flatten, rename or replace its current wiki/docs/assets/site hierarchy.** Improvements strengthen navigation, content quality and validation in place.
 
-IKAI is a Turkana female name meaning “home.” Its guiding principle is a mirror, not a judge.
+The founder-provided Turkana naming context connects Akai, with reported spelling variants Ikai / Ekai, to “house” or “homestead.” Akai is retained as the clearest word-level gloss; the spelling variants are not assumed interchangeable, and the attribution remains unverified by independent linguistic or community review. No gendered naming rule is asserted. Its guiding principle is a mirror, not a judge.
 
 ## Research architecture
 
