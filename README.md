@@ -14,7 +14,7 @@ IKAI investigates what becomes possible when NAKEBUSEN's human practice and WARE
 
 GENJE ZA WARENA remains an independent creative and embodied practice; it may collaborate on movement research but is not an IKAI subsystem. FELOH maintains authorship, research direction, shared canon, provenance and governance.
 
-The name is recorded using the founder-provided Turkana naming context: a female name meaning “home”. This attribution is not a claim of independent linguistic or community validation.
+The founder-provided Turkana context connects Akai, with Ikai/Ekai reported as spelling variants, to house or homestead. Akai is the clearest word-level gloss in the current record; spelling, pronunciation, morphology, usage and community interpretation remain unvalidated. No gendered naming rule is asserted. See the [IKAI name and language-context note](docs/IKAI-NAME-NOTE.md).
 
 ## Start here
 

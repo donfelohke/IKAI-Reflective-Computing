@@ -1,13 +1,16 @@
-# IKAI — Name and Identity Note
+# IKAI — Name and language context
 
-**Status:** CANONICAL IDENTITY · owner-confirmed 2026-11-17.
+**Status:** Founder-provided naming context · pending independent linguistic and community validation  
+**Last reviewed:** 29 December 2026
 
-**IKAI is a Turkana female name meaning “home.”** This is the primary identity meaning and must be preserved in all current IKAI documentation and public descriptions. Do not replace it with a technical acronym, invent a competing etymology, or describe “Reflective Compute” as a translation.
+The founder-provided Turkana (Ng'aturkana) context connects **Akai**, with **Ikai/Ekai** reported as spelling variants in the project discussion, to **house / homestead**. Treat **Akai** as the clearest word-level gloss currently available in this record.
 
-**Reflective Compute** is IKAI's functional descriptor. **“A mirror, not a judge”** is its guiding metaphor. The name's meaning and the technical descriptor are distinct.
+The spelling relationship, pronunciation, morphology, language variety, usage and community interpretation of Akai/Ikai/Ekai have **not** been independently established here. Do not state that all forms are interchangeable, do not assert a gendered naming rule, and do not present “home” as a fully verified dictionary translation without a cited linguistic source or attributed fluent-speaker/community confirmation.
 
-The idea of home informs the research: belonging, reflection, embodiment, memory, continuity, privacy and a personally controlled environment. It does not prescribe a particular device or imply that a mirror is the only interface.
+**Public wording:** “The founder-provided Turkana context associates Akai/Ikai with house or homestead; spelling and usage remain subject to community and linguistic validation.”
 
-**Boundary:** IKAI remains research / work in progress, not a released product or commercial interface. Commercial enquiries route through NAKEBUSEN.
+**Project descriptor:** Reflective Computing. This is a functional description, not an etymology or acronym expansion.
 
-Technology policy: follow the [IKAI identity and native technology boundary](IDENTITY-AND-NATIVE-TECHNOLOGY-BOUNDARY-2026-11-17.md) and the [WARENA Technology Constitution](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md).
+**Guiding principle:** A mirror, not a judge.
+
+This note supersedes stronger, unqualified wording in earlier active README, wiki and website copy. Historical dated records retain their original wording for provenance; they should not be reused as current public linguistic authority without this qualification.
