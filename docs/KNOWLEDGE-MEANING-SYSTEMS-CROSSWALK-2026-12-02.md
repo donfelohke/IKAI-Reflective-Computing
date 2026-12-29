@@ -1,9 +1,9 @@
 # Meaning, Experience & Reflective Computing — IKAI Research Crosswalk
 
 **Status:** RESEARCH ROUTING NOTE — IKAI remains research / work in progress  
-**Canonical shared framework:** [FELOH Corpus — Knowledge, Meaning & Systems Atlas](https://github.com/donfelohke/feloh-corpus/blob/main/docs/KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md)
+**Canonical shared framework:** [FELOH Corpus — Knowledge, Meaning & Systems Atlas](https://github.com/donfelohke/Black-Afrika/blob/main/docs/KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md)
 
-IKAI investigates reflective computing and participant-controlled interaction. This crosswalk identifies relevant intellectual disciplines without turning philosophical concepts into unsupported engineering claims. Shared terminology and language-evidence rules are maintained in the [FELOH Corpus glossary](https://github.com/donfelohke/feloh-corpus/blob/main/docs/glossary.md) and [Terminology, Naming & Translation Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/TERMINOLOGY-AND-TRANSLATION-REGISTER.md).
+IKAI investigates reflective computing and participant-controlled interaction. This crosswalk identifies relevant intellectual disciplines without turning philosophical concepts into unsupported engineering claims. Shared terminology and language-evidence rules are maintained in the [FELOH Corpus glossary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/glossary.md) and [Terminology, Naming & Translation Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/TERMINOLOGY-AND-TRANSLATION-REGISTER.md).
 
 ## Relevant disciplines
 
@@ -36,6 +36,6 @@ For each study, distinguish participant report, observed behaviour, instrument o
 - [IKAI research protocol](RESEARCH-PROTOCOL.md)
 - [Research evidence and release criteria](research-evidence-and-release-criteria.md)
 - [Privacy model](privacy-model.md)
-- [FELOH Corpus Atlas](https://github.com/donfelohke/feloh-corpus/blob/main/docs/KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md)
+- [FELOH Corpus Atlas](https://github.com/donfelohke/Black-Afrika/blob/main/docs/KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md)
 
 This note does not claim a validated account of consciousness or an implemented reflective-computing product.
