@@ -8,8 +8,8 @@ How have particular African intellectual traditions described existence, personh
 
 The parent research programme is the FELOH Sovereign Corpus *Before Africa* dossier.
 
-**Master dossier (canon):** https://github.com/donfelohke/feloh-corpus/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md  
-**Continental atlas & populations brief:** https://github.com/donfelohke/feloh-corpus/blob/main/docs/research-briefs/continental-atlas-and-populations-2026-11.md
+**Master dossier (canon):** https://github.com/donfelohke/Black-Afrika/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md  
+**Continental atlas & populations brief:** https://github.com/donfelohke/Black-Afrika/blob/main/docs/research-briefs/continental-atlas-and-populations-2026-11.md
 
 ## Comparative discipline
 
@@ -56,7 +56,7 @@ Link population-genetic and archaeological findings (Takarkori, southern African
 
 ## Research resources and source discipline — 11 November 2026
 
-**Canonical annotated references and materials register:** https://github.com/donfelohke/feloh-corpus/blob/main/docs/research-briefs/before-africa-source-catalogue-2026-11.md
+**Canonical annotated references and materials register:** https://github.com/donfelohke/Black-Afrika/blob/main/docs/research-briefs/before-africa-source-catalogue-2026-11.md
 
 Use the corpus source catalogue for primary archaeological and ancient-DNA research, specialist language references, African historiography, oral-history methods and research-ethics resources. The corpus master dossier remains the canonical framework; this IKAI note owns only the reflective-compute and knowledge-governance interpretation.
 
@@ -77,7 +77,7 @@ For any dialogue between historical traditions and IKAI:
 
 Henry Odera Oruka's Sage Philosophy Project is a significant Kenyan case for examining individual reasoning, oral dialogue, attribution and critical engagement with inherited beliefs. The distinction between folk sage and philosophic sage is useful for research, but should not become a person-ranking system or a digital classification. IKAI may draw a limited methodological lesson: preserve context, make interpretation inspectable, allow disagreement, keep participants in control and respect refusal. It must not score, diagnose or label a participant as wise, philosophical or otherwise.
 
-This is a contemporary design correspondence only. Oruka's project was a philosophical research programme, not a precursor implementation of reflective computing. See the [FELOH Corpus Oruka dossier](https://github.com/donfelohke/feloh-corpus/blob/main/docs/ORUKA-SAGE-PHILOSOPHY-AND-PHILOSOPHIC-SAGACITY-2026-11-20.md) for primary-source direction, scholarly critiques and full methodological safeguards.
+This is a contemporary design correspondence only. Oruka's project was a philosophical research programme, not a precursor implementation of reflective computing. See the [FELOH Corpus Oruka dossier](https://github.com/donfelohke/Black-Afrika/blob/main/docs/ORUKA-SAGE-PHILOSOPHY-AND-PHILOSOPHIC-SAGACITY-2026-11-20.md) for primary-source direction, scholarly critiques and full methodological safeguards.
 
 **Maturity:** RESEARCH. No IKAI feature, participant evaluation or interview archive is claimed.
 
@@ -86,7 +86,7 @@ This is a contemporary design correspondence only. Oruka's project was a philoso
 
 Henry Odera Oruka's Sage Philosophy Project is a significant Kenyan case for examining individual reasoning, oral dialogue, attribution and critical engagement with inherited beliefs. The distinction between folk sage and philosophic sage is useful for research, but should not become a person-ranking system or a digital classification. IKAI may draw a limited methodological lesson: preserve context, make interpretation inspectable, allow disagreement, keep participants in control and respect refusal. It must not score, diagnose or label a participant as wise, philosophical or otherwise.
 
-This is a contemporary design correspondence only. Oruka's project was a philosophical research programme, not a precursor implementation of reflective computing. See the [FELOH Corpus Oruka dossier](https://github.com/donfelohke/feloh-corpus/blob/main/docs/ORUKA-SAGE-PHILOSOPHY-AND-PHILOSOPHIC-SAGACITY-2026-11-20.md) for primary-source direction, scholarly critiques and full methodological safeguards.
+This is a contemporary design correspondence only. Oruka's project was a philosophical research programme, not a precursor implementation of reflective computing. See the [FELOH Corpus Oruka dossier](https://github.com/donfelohke/Black-Afrika/blob/main/docs/ORUKA-SAGE-PHILOSOPHY-AND-PHILOSOPHIC-SAGACITY-2026-11-20.md) for primary-source direction, scholarly critiques and full methodological safeguards.
 
 **Maturity:** RESEARCH. No IKAI feature, participant evaluation or interview archive is claimed.
 
@@ -94,10 +94,10 @@ This is a contemporary design correspondence only. Oruka's project was a philoso
 
 ## African Civilizations research expansion — 2 December 2026
 
-The FELOH Corpus has expanded the shared programme with an evidence-led [African Civilizations — Knowledge, Science, Technology and Historical Representation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) dossier. It covers the Amenemope–Proverbs comparison, Felkin's Buganda caesarean account, Mungo Park's West African observations, metallurgy, built heritage, manuscript cultures, ecological knowledge and cartographic representation.
+The FELOH Corpus has expanded the shared programme with an evidence-led [African Civilizations — Knowledge, Science, Technology and Historical Representation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) dossier. It covers the Amenemope–Proverbs comparison, Felkin's Buganda caesarean account, Mungo Park's West African observations, metallurgy, built heritage, manuscript cultures, ecological knowledge and cartographic representation.
 
 IKAI's contribution remains bounded to personhood, reflection, participant authority and knowledge governance. Historical analogies are contemporary interpretations, not claims that past traditions anticipated digital systems.
 
 ## BLACK HINTERLAND alignment — 22 November 2026
 
-The integrated programme map is [BLACK HINTERLAND — BEFORE AFRICA](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md). IKAI's current bounded extension is [Black Hinterland — Existence, Knowledge Governance and Reflective Futures](BLACK-HINTERLAND-EXISTENCE-KNOWLEDGE-AND-REFLECTIVE-FUTURES-2026-11-22.md). This earlier note remains the record of IKAI's initial comparative research questions. Preserve the distinction between historical traditions and contemporary design interpretation.
+The integrated programme map is [BLACK HINTERLAND — BEFORE AFRICA](https://github.com/donfelohke/Black-Afrika/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md). IKAI's current bounded extension is [Black Hinterland — Existence, Knowledge Governance and Reflective Futures](BLACK-HINTERLAND-EXISTENCE-KNOWLEDGE-AND-REFLECTIVE-FUTURES-2026-11-22.md). This earlier note remains the record of IKAI's initial comparative research questions. Preserve the distinction between historical traditions and contemporary design interpretation.
