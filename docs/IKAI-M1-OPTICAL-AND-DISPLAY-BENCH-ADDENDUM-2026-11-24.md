@@ -1,5 +1,7 @@
 # IKAI Mirror M1 — Optical and Display Bench Addendum
 
+> **Ecosystem identity · 29 December 2026:** IKAI is reflective-computing research, not a fourth practice. The current practice triad is **GRACE · NAKEBUSEN**, **GRIT · WARENA**, and **GLORY · GENJE**. “MIRROR” describes a research theme and possible embodiment, not a replacement practice identity. **ONLY NAKEBUSEN TRANSACTS.**
+
 **Date:** 2026-11-24  
 **Status:** RESEARCH / PROPOSED TEST PROTOCOL  
 **Relationship:** Supplements the existing [M1 Engineering Validation Specification](IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md), [Mirror Technology Research](IKAI-MIRROR-TECHNOLOGY-AND-SCHOLARLY-RESEARCH-2026-11-18.md) and [Real-Time Bidirectional I/O Study](IKAI-REALTIME-BIDIRECTIONAL-IO-AND-MIRROR-SYSTEMS-2026-11-22.md).  
