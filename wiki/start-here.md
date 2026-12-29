@@ -7,7 +7,7 @@ IKAI is a research programme investigating reflective computing and human-direct
 
 ## What IKAI is
 
-IKAI is a Turkana female name meaning **home**. Its technical descriptor is **Reflective Compute**. The name's meaning and the technical description are distinct: “home” is not an acronym.
+The founder-provided Turkana context connects **Akai**, with **Ikai/Ekai** reported as spelling variants, to **house / homestead**. Akai is the clearest word-level gloss in the current record; spelling, pronunciation, morphology and community usage remain unvalidated. No gendered naming rule is asserted. The technical descriptor is **Reflective Computing**; it is not an etymology or acronym. See the [name and language-context note](../docs/IKAI-NAME-NOTE.md).
 
 The guiding metaphor is **a mirror, not a judge**. IKAI explores systems that help people inspect, reflect and interact while preserving human agency. It must not identify, rank, diagnose, score or covertly profile people.
 
