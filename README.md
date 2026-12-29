@@ -37,7 +37,7 @@ The founder-provided Turkana naming context connects **Akai** (with reported spe
 - [Research agenda](docs/research-agenda.md) · [Research protocol](docs/RESEARCH-PROTOCOL.md).
 - [Research evidence and release criteria](docs/research-evidence-and-release-criteria.md).
 - [Privacy model and participant authority](docs/privacy-model.md).
-- [Knowledge base](wiki/) · [Documentation index](docs/README.md).
+- [Knowledge base](wiki/index.md) · [Documentation index](docs/README.md).
 
 ## Compute Mirror research · 26 December 2026
 
