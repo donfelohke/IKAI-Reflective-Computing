@@ -1,15 +1,17 @@
 # WARENA Technology Constitution — Native, Libre and User-Controlled Computing
 
+> **Authority notice · 29 December 2026:** This file is retained in IKAI for historical context and cross-domain policy visibility. The canonical policy and current WARENA naming authority reside in [WARENA-Digital/docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) and [WARENA-Digital/docs/WARENA-NAME-NOTE.md](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/WARENA-NAME-NOTE.md). If this copy diverges, WARENA's canonical records govern. IKAI's name context is governed by [IKAI-NAME-NOTE.md](IKAI-NAME-NOTE.md).
+
 **Effective date:** 2026-11-17  
-**Status:** CANONICAL POLICY — owner-directed  
+**Status:** HISTORICAL MIRROR OF WARENA POLICY — consult the current WARENA Technology Constitution for canonical authority  
 **Authority:** WARENA architecture; shared terminology and provenance governed by the FELOH Corpus  
 **Related principle:** **Freedom Is a System.**
 
 ## 1. WARENA identity
 
-**WARENA — Warena Architecture Re Network/ed Artefact.**
+**WARENA — Warena Advanced Reproducible Extensible Networked Artefact/s.**
 
-This is the canonical project expansion. Preserve the deliberate form **Network/ed**: it accommodates both network architecture and networked artefacts. Do not silently replace it with older expansions or treat it as an ordinary acronym whose components must be forced into a single grammatical phrase.
+This is the current recursive expansion. Preserve the exact sequence **Advanced · Reproducible · Extensible · Networked · Artefact/s**. The former “Architecture Re Network/ed Artefact” construction is superseded historical wording and must not be reused.
 
 WARENA is an architecture for creating, connecting, reproducing, maintaining and evolving computational artefacts. It is not merely a Linux distribution, desktop environment or product catalogue.
 
@@ -84,7 +86,7 @@ Do not claim a working mirror, validated sensing pipeline, motion-tracking accur
 ## 5. Architecture decisions retained
 
 - WARENA remains the infrastructure and systems-engineering domain.
-- IKAI remains reflective, embodied and spatial-computing research; its name means home.
+- IKAI remains reflective, embodied and spatial-computing research. Its founder-provided Turkana naming context associates Akai (with reported Ikai/Ekai spelling variants) with house or homestead; Akai is the clearest word-level gloss, and linguistic/community validation remains pending. See the current [IKAI name note](IKAI-NAME-NOTE.md).
 - GENJE remains the cultural, movement and creative-practice domain.
 - FELOH Corpus remains the shared source of record for terms, governance, provenance and evidence.
 - NAKEBUSEN remains the sole commercial interface.
