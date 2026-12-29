@@ -44,7 +44,7 @@ Keep the knowledge-base index, research source register, M1 validation specifica
 
 ## Canonical references
 
-- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus)
+- [FELOH Corpus](https://github.com/donfelohke/Black-Afrika)
 - [WARENA](https://github.com/donfelohke/WARENA)
 - [GENJE](https://github.com/donfelohke/Genje)
 - [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN)
