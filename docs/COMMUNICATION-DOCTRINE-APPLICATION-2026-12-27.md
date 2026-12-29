@@ -12,7 +12,7 @@ A mirror, not a judge. IKAI researches the relationship between NAKEBUSEN human 
 
 ## Local application
 
-Apply the seven integrated disciplines: **Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy.** Build substantive messages around audience → outcome → mechanism → evidence → boundary → next action. The work must demonstrate the claim through inspectable artefacts and real behaviour. Mark every claim with its actual maturity; do not promote research or proposals into implementation, validation or deployment.
+Apply the six copy disciplines: **Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creativecopy.** Researchcopy, technical communication and UX microcopy are cross-cutting modes. Build substantive messages around audience → outcome → mechanism → evidence → boundary → next action. The work must demonstrate the claim through inspectable artefacts and real behaviour. Mark every claim with its actual maturity; do not promote research or proposals into implementation, validation or deployment.
 
 Every research record should state question, scope, prior work, system boundary, assumptions, method, instruments, versions, experimental conditions, participant authority, consent/withdrawal, data governance, observations, transformations, interpretation, uncertainty, results, negative results, limitations and reproducibility. Start with technology-neutral foundations before selecting a stack. Distinguish basics (introductory knowledge), fundamentals (governing principles), primitives (composable building blocks) and foundations (shared models and rules).
 
