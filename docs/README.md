@@ -94,7 +94,7 @@ The repositories have distinct authority and responsibilities; IKAI integrates r
 
 IKAI's bounded contribution concerns researchable questions about perception, attention, memory, interoception and embodied cognition. The shared FELOH Corpus [50-claim evidence review](https://github.com/donfelohke/Black-Afrika/blob/main/docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) records wider historical, physiological, metaphysical and institutional propositions. Spiritual and metaphysical propositions remain attributed interpretations, not established physical mechanisms or IKAI engineering requirements.
 
-IKAI is a Turkana female name meaning “home”; this is the founder-provided naming context. Guiding principle: **a mirror, not a judge.** No identification, ranking, diagnosis, covert monitoring or hidden profiling. **ONLY NAKEBUSEN TRANSACTS.**
+The founder-provided Turkana context connects Akai, with Ikai/Ekai reported as spelling variants, to house/homestead. The spelling relationship and community interpretation remain unvalidated; no gendered naming rule is asserted. See [IKAI Name and Language Context](IKAI-NAME-NOTE.md). Guiding principle: **a mirror, not a judge.** No identification, ranking, diagnosis, covert monitoring or hidden profiling. **ONLY NAKEBUSEN TRANSACTS.**
 
 ## Cooperative, federated and embodied systems — 2026-11-27
 
