@@ -38,7 +38,7 @@ Movement may be a participant-authored subject of reflection, but the underlying
 - Laban Movement Analysis is a framework for observing and describing movement.
 - Bartenieff Fundamentals is a related movement practice.
 
-See the [Ohio State University Department of Dance resource overview](https://dance.osu.edu/research/dnb/resources) and the [FELOH Corpus research brief](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/labanotation-and-reflective-computing-2026-11.md).
+See the [Ohio State University Department of Dance resource overview](https://dance.osu.edu/research/dnb/resources) and the [FELOH Corpus research brief](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/labanotation-and-reflective-computing-2026-11.md).
 
 IKAI must not assume that movement notation reveals inner state. A person may use a score, journal or annotation to reflect on their own practice; the system must not convert that record into diagnosis, identity label, emotion estimate, personality inference or capability score.
 
