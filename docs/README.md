@@ -110,7 +110,7 @@ The repositories have distinct authority and responsibilities; IKAI integrates r
 
 IKAI's bounded contribution concerns researchable questions about perception, attention, memory, interoception and embodied cognition. The shared FELOH Corpus [50-claim evidence review](https://github.com/donfelohke/Black-Afrika/blob/main/docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) records wider historical, physiological, metaphysical and institutional propositions. Spiritual and metaphysical propositions remain attributed interpretations, not established physical mechanisms or IKAI engineering requirements.
 
-The founder-provided Turkana naming context connects Akai (with reported spelling variants Ikai / Ekai) to “home” or “homestead”; Akai is retained as the clearest word-level gloss. The spellings are not assumed interchangeable, and the attribution remains unverified by independent linguistic or community review. No gendered naming rule is asserted. Guiding principle: **a mirror, not a judge.** No identification, ranking, diagnosis, covert monitoring or hidden profiling. **ONLY NAKEBUSEN TRANSACTS.**
+The founder-provided Turkana naming context connects Akai (with reported spelling variants Ikai / Ekai) to “house” or “homestead”; Akai is retained as the clearest word-level gloss. The spellings are not assumed interchangeable, and the attribution remains unverified by independent linguistic or community review. No gendered naming rule is asserted. Guiding principle: **a mirror, not a judge.** No identification, ranking, diagnosis, covert monitoring or hidden profiling. **ONLY NAKEBUSEN TRANSACTS.**
 
 ## Cooperative, federated and embodied systems — 2026-11-27
 
