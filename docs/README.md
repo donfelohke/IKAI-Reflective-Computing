@@ -27,6 +27,12 @@ FELOH is an independently authored, African-centred body of work, intellectual i
 - [Project overview](PROJECT-OVERVIEW-2026-12-29.md) — purpose, scope, workstreams, authority boundaries, evidence expectations and current documentation entry points.
 
 
+## Canonical domain metadata · 04
+
+**Repository:** `IKAI-Reflective-Computing`  
+**Category:** Research & Experimentation  
+**Canonical domain statement:** Reflective computing, exploratory research, experimental architectures, interdisciplinary inquiry and emerging computational possibilities.
+
 ## Canonical ecosystem identity and metadata
 
 - [FELOH Repository Metadata Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md) — exact repository descriptions, topic proposals and GitHub metadata boundaries.
