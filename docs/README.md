@@ -1,5 +1,10 @@
 # IKAI Documentation Index
 
+## Shared copy research · 29 December 2026
+
+- [FELOH Copy Research Master Bibliography](https://github.com/donfelohke/Black-Afrika/blob/9be8c3bb6064761247d45154b88652ed540436f8/research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md) — shared annotated source library, research methods, evidence standards and project-specific copy-research routing. This index remains authoritative for this repository's specialist documentation.
+
+
 ## Foundations · 26 December 2026
 
 Start with the shared, technology-neutral foundations before selecting an implementation:
@@ -94,7 +99,7 @@ The repositories have distinct authority and responsibilities; IKAI integrates r
 
 IKAI's bounded contribution concerns researchable questions about perception, attention, memory, interoception and embodied cognition. The shared FELOH Corpus [50-claim evidence review](https://github.com/donfelohke/Black-Afrika/blob/main/docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) records wider historical, physiological, metaphysical and institutional propositions. Spiritual and metaphysical propositions remain attributed interpretations, not established physical mechanisms or IKAI engineering requirements.
 
-The founder-provided Turkana context connects Akai, with Ikai/Ekai reported as spelling variants, to house/homestead. The spelling relationship and community interpretation remain unvalidated; no gendered naming rule is asserted. See [IKAI Name and Language Context](IKAI-NAME-NOTE.md). Guiding principle: **a mirror, not a judge.** No identification, ranking, diagnosis, covert monitoring or hidden profiling. **ONLY NAKEBUSEN TRANSACTS.**
+The founder-provided Turkana naming context connects Akai (with reported spelling variants Ikai / Ekai) to “home” or “homestead”; Akai is retained as the clearest word-level gloss. The spellings are not assumed interchangeable, and the attribution remains unverified by independent linguistic or community review. No gendered naming rule is asserted. Guiding principle: **a mirror, not a judge.** No identification, ranking, diagnosis, covert monitoring or hidden profiling. **ONLY NAKEBUSEN TRANSACTS.**
 
 ## Cooperative, federated and embodied systems — 2026-11-27
 

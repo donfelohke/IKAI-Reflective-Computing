@@ -14,7 +14,7 @@ IKAI investigates what becomes possible when NAKEBUSEN's human practice and WARE
 
 GENJE ZA WARENA remains an independent creative and embodied practice; it may collaborate on movement research but is not an IKAI subsystem. FELOH maintains authorship, research direction, shared canon, provenance and governance.
 
-The founder-provided Turkana context connects Akai, with Ikai/Ekai reported as spelling variants, to house or homestead. Akai is the clearest word-level gloss in the current record; spelling, pronunciation, morphology, usage and community interpretation remain unvalidated. No gendered naming rule is asserted. See the [IKAI name and language-context note](docs/IKAI-NAME-NOTE.md).
+The founder-provided Turkana naming context connects **Akai** (with reported spelling variants **Ikai / Ekai**) to “home” or “homestead”; Akai is retained as the clearest word-level gloss. These spellings are not assumed to be linguistically interchangeable, and the attribution remains unverified by independent linguistic or community review. No gendered naming rule is asserted.
 
 ## Start here
 
@@ -79,8 +79,8 @@ The canonical cross-repository ownership map, public presentation, audience jour
 
 ## Public copy and editorial standard
 
-This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use research-led language that states the question, architecture, method, privacy model, validation criteria and maturity. Preserve “A mirror, not a judge”. Never imply face identification, biometric authority, diagnosis, emotion scoring, covert surveillance or product release. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
-- [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) — shared guidance for functional eyecandy, technical proof, web journeys and evidence-based campaigns; owner-approved working standard; see the consolidated system in FELOH Corpus.
+This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). Use research-led language that states the question, architecture, method, privacy model, validation criteria and maturity. Preserve “A mirror, not a judge”. Never imply face identification, biometric authority, diagnosis, emotion scoring, covert surveillance or product release. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
+- [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md) — shared guidance for functional eyecandy, technical proof, web journeys and evidence-based campaigns; owner-approved working standard; see the consolidated system in FELOH Corpus.
 
 ## Communication standard
 
@@ -94,9 +94,13 @@ Show research questions, architecture alternatives, experimental protocols, meas
 
 ## SHOW, DON'T TELL — owner-approved communication system
 
-[FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs the six copy disciplines—Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creativecopy—across the portfolio. Researchcopy is a cross-cutting mode alongside technical communication and UX microcopy. Apply outcome → mechanism → evidence → boundary → next action. Demonstrate real work, interfaces, service terms, source records and validation; label research and proposals honestly. This repository remains authoritative for its specialist facts, evidence and release status.
+[FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs six production disciplines—BRANDCOPY, DESIGNCOPY, TECHCOPY, WEBCOPY, ADCOPY and CREATIVE COPY—across the portfolio. COPY RESEARCH / RESEARCHCOPY is the cross-cutting evidence discipline informing all six, not a seventh production channel. Apply outcome → mechanism → evidence → boundary → next action. Demonstrate real work, interfaces, service terms, source records and validation; label research and proposals honestly. This repository remains authoritative for its specialist facts, evidence and release status.
 
 
 ## SHOW, DON'T TELL
 
-- [SHOW, DON'T TELL application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — practice-specific Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy rules.
+This repository applies **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY** under the shared [FELOH communication system](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). See the [repository-specific application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) for its audience, evidence, design and authority requirements. The governing sequence is **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**.
+
+## Shared communication and copy research
+
+The cross-project source library and method are maintained in the [FELOH Copy Research Master Bibliography](https://github.com/donfelohke/Black-Afrika/blob/9be8c3bb6064761247d45154b88652ed540436f8/research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md). **Research focus for this repository:** Research and design copy: optical and computing literature, human-computer interaction, participant authority, accessibility, privacy and research-status language. Copy research informs BRANDCOPY, DESIGNCOPY, TECHCOPY, WEBCOPY, ADCOPY and CREATIVE COPY; Researchcopy is the cross-cutting evidence discipline. This repository remains authoritative for its own project facts, source evidence, operations and release status.
