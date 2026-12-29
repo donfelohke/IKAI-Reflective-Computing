@@ -211,9 +211,9 @@ No performance target is asserted by this document. Proposed numerical threshold
 
 ## 13. Source register
 
-- IKAI governance: https://github.com/donfelohke/Ikai/blob/main/GOVERNANCE.md
-- IKAI research protocol: https://github.com/donfelohke/Ikai/blob/main/docs/RESEARCH-PROTOCOL.md
-- WARENA spatial/XR architecture: https://github.com/donfelohke/WARENA/blob/main/docs/SPATIAL-COMPUTING-XR-AI-ARCHITECTURE-2026-11-20.md
+- IKAI governance: https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/GOVERNANCE.md
+- IKAI research protocol: https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/RESEARCH-PROTOCOL.md
+- WARENA spatial/XR architecture: https://github.com/donfelohke/WARENA-Digital/blob/main/docs/SPATIAL-COMPUTING-XR-AI-ARCHITECTURE-2026-11-20.md
 - Reflected Reality: https://doi.org/10.1145/3631431
 - Mirror-transcending aerial imaging: https://doi.org/10.1002/jsid.70045
 - OpenXR specification changelog: https://github.com/KhronosGroup/OpenXR-Docs/blob/main/CHANGELOG.Docs.md
