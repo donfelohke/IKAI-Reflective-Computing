@@ -6,10 +6,11 @@ Reflective-computing research at the intersection of NAKEBUSEN and WARENA; not a
 
 ## Shared public hierarchy
 
-- GRACE · NAKEBUSEN — specialist loc care.
-- GRIT · WARENA — engineering capability.
-- GLORY · GENJE — creative expression.
+- GRACE · NAKEBUSEN — specialist loc-care practice and enterprise.
+- GRIT · WARENA — systems engineering and technical practice.
+- GLORY · GENJE — independent creative practice.
 - F3L0H is the connecting person, not a fourth practice.
+- ROOT, CAPABILITY and EXPRESSION are functional descriptors only; they do not replace the three practice identities.
 - ONLY NAKEBUSEN TRANSACTS.
 
 ## Public entry and conversion
