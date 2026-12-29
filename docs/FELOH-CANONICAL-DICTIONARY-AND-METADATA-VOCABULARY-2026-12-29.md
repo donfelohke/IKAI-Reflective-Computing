@@ -105,6 +105,10 @@ Topics and homepage values above are canonical proposals; verify the actual GitH
 | **GENJE** | Genge-rooted digital arts, research and creative expression. Founder interpretation: GENJE = GREATNESS. | An assertion of linguistic consensus or a separate checkout |
 | **GENJENESS** | Expressive extension associated with GENJE and founder identity. | A technical standard |
 | **GENJE ZA WARENA** | Preferred expression connecting GENJE's creative practice with WARENA's technical practice. | GENJE WORKS as the preferred name |
+| **ROOT** | Functional descriptor for grounded human practice, especially the NAKEBUSEN context. | A replacement for the canonical **GRACE · NAKEBUSEN** identity |
+| **CAPABILITY** | Functional descriptor for enabling technical capability, especially WARENA engineering. | A replacement for the canonical **GRIT · WARENA** identity |
+| **INTEGRATION** | Functional descriptor for IKAI's research relationship between human practice and technical capability. | A fourth FELOH practice or a commercial venture |
+| **EXPRESSION** | Functional descriptor for GENJE's creative work across sound, movement and experience. | A replacement for the canonical **GLORY · GENJE** identity |
 | **IKAI** | Reflective-computing research identity. Treat the name's linguistic interpretation with the stated evidence and uncertainty. | A launched product or autonomous biometric authority |
 | **Black-Afrika** | Exact repository and research identity. | An alternative repo slug for FELOH Corpus |
 | **FELOH Corpus** | Shared research, governance, evidence, terminology and cross-project knowledge system housed in Black-Afrika. | A separate ninth repository |
