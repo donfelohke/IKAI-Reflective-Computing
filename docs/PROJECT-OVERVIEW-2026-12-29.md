@@ -46,3 +46,12 @@ WARENA owns systems engineering and reproducible infrastructure. NAKEBUSEN provi
 **Recommended GitHub topics:** `reflective-computing` · `human-computer-interaction` · `privacy` · `local-first` · `optical-computing` · `research` · `human-centered-design`
 
 These values are the repository's discovery metadata baseline. The description and topics must be applied in GitHub repository Settings → General; recording them here does not itself change those settings. Keep this block aligned with the canonical metadata standard in [FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md). The public website is the shared homepage and discovery front door; this repository remains authoritative for the specialist scope defined above.
+
+## Canonical repository identity and public description
+
+**Repository:** `donfelohke/IKAI-Reflective-Computing`  
+**Public identity:** Researching mirror-computers, optical systems, embedded computing, computer vision and human-centred environments. Powered by WARENA · NAKEBUSEN.  
+**Canonical public platform:** https://donfelohke.github.io/  
+**Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
+
+This is the current public-facing repository identity. Older dated planning and audit documents remain historical records and must not be treated as alternate current names, descriptions or repository roles.
