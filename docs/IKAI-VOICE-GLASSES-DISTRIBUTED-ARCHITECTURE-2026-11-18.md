@@ -14,7 +14,7 @@
 | System identity | Distributed reflective-computing platform, not a single appliance |
 | Interaction ethic | A mirror, not a judge; participant controls pace, interpretation, memory and exit |
 
-IKAI is a Turkana female name meaning **home**. This informs the research interest in continuity, belonging and participant control; it is not a claim that a device can define identity.
+The founder-provided Turkana naming context connects Akai, with reported spelling variants Ikai / Ekai, to “house” or “homestead.” Akai is retained as the clearest word-level gloss; the spelling variants are not assumed interchangeable, and the attribution remains unverified by independent linguistic or community review. No gendered naming rule is asserted. This founder-provided context informs the research interest in continuity, belonging and participant control; it is not a claim that a device can define identity.
 
 ## 2. Distributed topology
 

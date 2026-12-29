@@ -70,7 +70,7 @@ This essay is a required philosophical reference for the JavaScript prohibition.
 
 ## 4. IKAI identity and scope
 
-**IKAI is a Turkana female name meaning “home.”** This user-confirmed cultural meaning is primary. Do not invent an acronym expansion or substitute an unverified etymology.
+**Founder-provided naming context:** The founder-provided Turkana naming context connects Akai, with reported spelling variants Ikai / Ekai, to “house” or “homestead.” Akai is retained as the clearest word-level gloss; the spelling variants are not assumed interchangeable, and the attribution remains unverified by independent linguistic or community review. No gendered naming rule is asserted. Do not invent an acronym expansion or present the attribution as independently validated.
 
 IKAI's technical descriptor may be **Reflective / Embodied Spatial Computing**; “a mirror, not a judge” remains a guiding metaphor, not a translation of the name.
 

@@ -71,7 +71,7 @@ Survey and qualify existing native interfaces before inventing a new stack. Cand
 
 ## 6. Interface-contract update — 27 November 2026
 
-The WARENA cross-project standards review now provides a more precise Linux integration map: [Real-Time Bidirectional I/O — Standards and Interface Update](https://github.com/donfelohke/WARENA/blob/main/docs/research/REALTIME-BIDIRECTIONAL-IO-REFERENCE-UPDATE-2026-11-27.md).
+The WARENA cross-project standards review now provides a more precise Linux integration map: [Real-Time Bidirectional I/O — Standards and Interface Update](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/REALTIME-BIDIRECTIONAL-IO-REFERENCE-UPDATE-2026-11-27.md).
 
 For IKAI, retain the following distinctions:
 
@@ -127,4 +127,4 @@ Literature review → hypothesis → optical bench test → subsystem prototype 
 
 IKAI owns the reflective environment, optical research and participant-facing interaction. WARENA owns enabling compute, device interfaces, timing, local infrastructure and reproducible system validation. GENJE owns authored movement and creative interpretation. FELOH Corpus owns shared canon and evidence standards. NAKEBUSEN remains the only commercial transaction interface.
 
-**Related:** [IKAI M1 validation](IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md) · [REFLECTION± research](REFLECTION-PLUS-MINUS-LIGHT-IN-LIGHT-OUT-COMPUTE-RESEARCH-2026-11-21.md) · [WARENA real-time I/O architecture](https://github.com/donfelohke/WARENA/blob/main/docs/REALTIME-BIDIRECTIONAL-IO-AND-DISPLAY-PIPELINES-2026-11-22.md)
+**Related:** [IKAI M1 validation](IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md) · [REFLECTION± research](REFLECTION-PLUS-MINUS-LIGHT-IN-LIGHT-OUT-COMPUTE-RESEARCH-2026-11-21.md) · [WARENA real-time I/O architecture](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/REALTIME-BIDIRECTIONAL-IO-AND-DISPLAY-PIPELINES-2026-11-22.md)
