@@ -37,3 +37,12 @@ WARENA owns systems engineering and reproducible infrastructure. NAKEBUSEN provi
 - [Research protocol](docs/RESEARCH-PROTOCOL.md)
 - [Research agenda](docs/research-agenda.md)
 - [Compute Mirror master dossier](docs/IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md)
+
+## Canonical GitHub discovery metadata
+
+**Canonical repository slug:** `IKAI-Reflective-Computing` (retain this exact slug; project identity is a display identity, not a replacement repository name).  
+**GitHub About description (canonical):** Researching mirror-computers, optical systems, embedded computing, computer vision and human-centred environments. Powered by WARENA · NAKEBUSEN.  
+**Recommended homepage:** https://donfelohke.github.io/  
+**Recommended GitHub topics:** `reflective-computing` · `human-computer-interaction` · `privacy` · `local-first` · `optical-computing` · `research` · `human-centered-design`
+
+These values are the repository's discovery metadata baseline. The description and topics must be applied in GitHub repository Settings → General; recording them here does not itself change those settings. Keep this block aligned with the canonical metadata standard in [FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md). The public website is the shared homepage and discovery front door; this repository remains authoritative for the specialist scope defined above.
