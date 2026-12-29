@@ -6,7 +6,7 @@
 
 IKAI studies reflective computing, mirror systems, embodied interfaces and human-controlled relationships between perception, deliberation and computation. The guiding principle is **a mirror, not a judge**. Its purpose is to support reflection and agency, not classify, rank or govern people.
 
-A working, user-supplied name note associates IKAI with a Turkana female name meaning “home.” Treat this as an attributed hypothesis pending verification of language variety, spelling, pronunciation, morphology and community usage; do not present it as an established etymology.
+The founder-provided Turkana naming context connects Akai, with reported spelling variants Ikai / Ekai, to “house” or “homestead.” Akai is retained as the clearest word-level gloss. The spelling relationship, pronunciation, morphology and community usage remain unverified; do not assert gendered naming rules or present the attribution as independently validated.
 
 ## Research architecture
 
@@ -44,10 +44,10 @@ Keep the knowledge-base index, research source register, M1 validation specifica
 
 ## Canonical references
 
-- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus)
-- [WARENA](https://github.com/donfelohke/WARENA)
-- [GENJE](https://github.com/donfelohke/Genje)
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN)
+- [FELOH Corpus](https://github.com/donfelohke/Black-Afrika)
+- [WARENA](https://github.com/donfelohke/WARENA-Digital)
+- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives)
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl)
 
 ## Shared brand reference
 

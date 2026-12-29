@@ -48,4 +48,4 @@ A component list, diagram or proposed architecture is not an integrated prototyp
 
 IKAI owns its research questions, methods, participant-facing design, privacy and evaluation records. WARENA supplies technical capability. GENJE may contribute movement and creative context but does not own sensing infrastructure. NAKEBUSEN remains the only commercial transaction interface; IKAI is not a booking feature or commercial product.
 
-The [FELOH Corpus Copy System](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COPY-SYSTEM-2026-11-24.md) governs shared voice and identity.
+The [FELOH Corpus Copy System](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-COPY-SYSTEM-2026-11-24.md) governs shared voice and identity.

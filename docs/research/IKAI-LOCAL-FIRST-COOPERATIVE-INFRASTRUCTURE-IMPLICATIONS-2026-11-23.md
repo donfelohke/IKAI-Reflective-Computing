@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-23 · **Status:** RESEARCH / DESIGN IMPLICATIONS  
 **Owner:** IKAI · MIRROR · **Guiding principle:** A mirror, not a judge.  
-**Name:** IKAI is a Turkana female name meaning “home.”
+**Name context:** The founder-provided Turkana explanation connects Akai, with reported spelling variants Ikai / Ekai, to “house” or “homestead.” Akai is retained as the clearest word-level gloss; the variants are not assumed interchangeable, and the attribution remains unverified by independent linguistic or community review. No gendered naming rule is asserted.
 
 ## 1. Research question
 
@@ -94,7 +94,7 @@ WARENA owns infrastructure and systems engineering. IKAI owns reflective-computi
 
 ## 8. Sources and related records
 
-- WARENA, [Cooperative Networking, Federation and Self-Hosted Services](https://github.com/donfelohke/WARENA/blob/main/docs/research/cooperative-networking-and-self-hosted-services-2026-11-23.md)
+- WARENA, [Cooperative Networking, Federation and Self-Hosted Services](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/cooperative-networking-and-self-hosted-services-2026-11-23.md)
 - GNUnet architecture: https://www.gnunet.org/en/architecture.html
 - W3C ActivityPub: https://www.w3.org/TR/activitypub/
 - Tor relay types: https://community.torproject.org/relay/types-of-relays/

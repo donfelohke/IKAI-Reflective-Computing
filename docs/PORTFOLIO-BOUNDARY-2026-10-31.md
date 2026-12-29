@@ -28,9 +28,9 @@ When IKAI appears in portfolio material, label it **RESEARCH** or **WORK IN PROG
 
 ## Related records
 
-- [FELOH corpus](https://github.com/donfelohke/feloh-corpus) — shared canon and evidence.
-- [GENJE](https://github.com/donfelohke/Genje) — creative practice.
-- [WARENA](https://github.com/donfelohke/WARENA) — systems engineering.
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — commercial interface.
+- [FELOH corpus](https://github.com/donfelohke/Black-Afrika) — shared canon and evidence.
+- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — creative practice.
+- [WARENA](https://github.com/donfelohke/WARENA-Digital) — systems engineering.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — commercial interface.
 
 The website repository is not modified by this record.

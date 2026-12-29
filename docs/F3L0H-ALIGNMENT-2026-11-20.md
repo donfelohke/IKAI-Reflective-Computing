@@ -1,7 +1,7 @@
 # IKAI alignment — F3L0H Master Corpus
 
 **Date:** 20 November 2026  
-**Canon:** [F3L0H Sovereign Master Corpus](https://github.com/donfelohke/feloh-corpus/blob/main/docs/F3L0H-SOVEREIGN-MASTER-CORPUS-2026-11-20.md)
+**Canon:** [F3L0H Sovereign Master Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/F3L0H-SOVEREIGN-MASTER-CORPUS-2026-11-20.md)
 
 ## Position
 

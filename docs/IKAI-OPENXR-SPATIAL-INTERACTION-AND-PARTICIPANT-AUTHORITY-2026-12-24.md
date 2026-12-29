@@ -28,7 +28,7 @@ IKAI must therefore distinguish:
 - the IKAI application deciding what to process or retain;
 - the participant's informed decision about the specific use.
 
-See WARENA's [XR Standards and Omniverse Evidence Update](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-OPENXR-OVXR-EVIDENCE-UPDATE-2026-12-24.md) and Monado's documentation: https://monado.freedesktop.org/.
+See WARENA's [XR Standards and Omniverse Evidence Update](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/WARENA-OPENXR-OVXR-EVIDENCE-UPDATE-2026-12-24.md) and Monado's documentation: https://monado.freedesktop.org/.
 
 ## 4. Participant-authority requirements
 

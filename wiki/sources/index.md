@@ -24,7 +24,7 @@ This page is the navigation layer for source provenance. Dated documents in docs
 - [Research protocol](../../docs/RESEARCH-PROTOCOL.md)
 - [Privacy model](../../docs/privacy-model.md)
 - [Research evidence and release criteria](../../docs/research-evidence-and-release-criteria.md)
-- [Repository governance](https://github.com/donfelohke/Ikai/blob/main/GOVERNANCE.md)
+- [Repository governance](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/GOVERNANCE.md)
 
 ## External scholarship and technical sources
 
