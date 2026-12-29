@@ -1,7 +1,7 @@
 # AI Assistance, Research Integrity and Participant Privacy
 
 **Status:** Proposed research policy  
-**Canonical policy:** [FELOH Corpus — AI-Assisted Development and Source Integrity](https://github.com/donfelohke/feloh-corpus/blob/main/AI-ASSISTED-DEVELOPMENT.md)
+**Canonical policy:** [FELOH Corpus — AI-Assisted Development and Source Integrity](https://github.com/donfelohke/Black-Afrika/blob/main/AI-ASSISTED-DEVELOPMENT.md)
 
 IKAI applies the canonical policy to reflective-compute research, interface experiments, embodied interaction, sensor studies and local computation.
 
