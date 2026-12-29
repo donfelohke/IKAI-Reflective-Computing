@@ -1,5 +1,7 @@
 # IKAI — SHOW, DON'T TELL application
 
+**Canonical standard:** [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md).
+
 **Scope:** Research narratives, technical hypotheses, interface concepts, experimental protocols and any future demonstrator communication.  
 **Authority:** IKAI owns its research questions, methods, privacy model and research evidence. NAKEBUSEN and WARENA retain authority over their respective source domains.
 
@@ -28,3 +30,11 @@ Where movement, beauty practice or spatial experience is described, distinguish 
 ## Non-negotiable boundaries
 
 No face identification, beauty scoring, diagnosis, emotion inference, covert profiling or automated judgement. No public cloud dependency for sensitive personal data. Any active sensing requires justified purpose, consent, threat analysis and separately reviewed protocol. **ONLY NAKEBUSEN TRANSACTS.**
+
+## Shared production taxonomy
+
+Apply the owner-approved FELOH SHOW, DON'T TELL Communication & Production System as the single cross-project standard: [canonical standard](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md).
+
+The six production disciplines are **Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy**. **Copy Research / Researchcopy is the cross-cutting evidence discipline** informing all six; it is not a seventh production channel. Technical Communication, UX Microcopy and Research Communication remain cross-cutting modes with their own specialist methods.
+
+Use **AUDIENCE → OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → NEXT ACTION**. Preserve specialist source authority, evidence maturity, consent, accessibility and the actual channel constraints. This local application explains how the shared standard operates in this repository; it does not replace the canonical standard or claim formal institutional ratification.
