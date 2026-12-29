@@ -10,11 +10,13 @@ IKAI investigates what becomes possible when NAKEBUSEN's human practice and WARE
 
 This is an integration of domains and capabilities. It is not a merger, a separate commercial enterprise, or a transfer of NAKEBUSEN's transaction authority. IKAI is not defined by a single device. A mirror is one possible experimental embodiment of reflective computing, not the project boundary.
 
-- **NAKEBUSEN — GRACE / ROOT:** human practice, craft, care, beauty, aesthetics, physical experience, practitioner expertise, participant relationships and the real-world context in which a need arises. NAKEBUSEN remains the sole commercial and transaction interface.
-- **WARENA — GRIT / CAPABILITY:** hardware, GNU/Linux, embedded systems, optics, sensing, graphics, networking, local computation, reproducible builds, maintenance, repair and operational engineering.
-- **IKAI — INTEGRATION / REFLECTIVE COMPUTING:** research into the interaction between human practice and sovereign computing; requirements, interfaces, experiments, evaluation and evidence.
-- **GENJE ZA WARENA — EXPRESSION:** independent movement, choreography, music and creative practice. GENJE may collaborate on movement research; it is not owned by or subordinated to IKAI.
-- **FELOH — AUTHORSHIP / GOVERNANCE:** research direction, shared terminology, intellectual continuity, provenance and cross-domain governance.
+- **GRACE · NAKEBUSEN:** human practice, loc care, craft, beauty, physical experience, practitioner expertise, participant relationships and the real-world context in which a need arises. NAKEBUSEN remains the sole commercial and transaction interface.
+- **GRIT · WARENA:** hardware, GNU/Linux, embedded systems, optics, sensing, graphics, networking, local computation, reproducible builds, maintenance, repair and operational engineering.
+- **IKAI — REFLECTIVE-COMPUTING RESEARCH:** investigates the interaction between human practice and sovereign computing; it owns its research questions, interfaces, experiments, evaluation and evidence, not a separate business or fourth practice.
+- **GLORY · GENJE:** independent movement, choreography, music and creative practice. **GENJE ZA WARENA** is the preferred expression connecting creative practice with technical practice; GENJE may collaborate on movement research but is not owned by or subordinated to IKAI.
+- **FELOH Corpus:** shared terminology, intellectual continuity, provenance and cross-domain governance; F3L0H is the connecting authorship identity, not a fourth practice.
+
+ROOT, CAPABILITY, INTEGRATION and EXPRESSION remain useful functional descriptors in technical models, but they do not replace the canonical GRACE · GRIT · GLORY mapping.
 
 The concise relationship remains: **WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates.** IKAI is the integration of NAKEBUSEN and WARENA, not a replacement for either.
 
