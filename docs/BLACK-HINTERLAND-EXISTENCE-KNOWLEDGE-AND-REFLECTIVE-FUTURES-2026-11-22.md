@@ -1,7 +1,7 @@
 # Black Hinterland — Existence, Knowledge Governance and Reflective Futures
 
 **IKAI / MIRROR research note · 22 November 2026 · Status: RESEARCH**  
-**Canonical framework:** [FELOH Corpus — BLACK HINTERLAND: BEFORE AFRICA](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md)
+**Canonical framework:** [FELOH Corpus — BLACK HINTERLAND: BEFORE AFRICA](https://github.com/donfelohke/Black-Afrika/blob/main/docs/BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md)
 
 ## Scope
 
@@ -29,7 +29,7 @@ Use primary texts in original languages where possible, critical translations, A
 
 - UNESCO, General History of Africa: https://www.unesco.org/en/general-history-africa
 - UNESCO, Global Africa and Volumes IX–XI: https://www.unesco.org/en/articles/general-history-africa-unesco-completes-pioneering-historical-oeuvre-and-launches-new-educational
-- FELOH Corpus, Oruka dossier: https://github.com/donfelohke/feloh-corpus/blob/main/docs/ORUKA-SAGE-PHILOSOPHY-AND-PHILOSOPHIC-SAGACITY-2026-11-20.md
-- FELOH Corpus, evidence and source catalogue: https://github.com/donfelohke/feloh-corpus/blob/main/docs/research-briefs/before-africa-source-catalogue-2026-11.md
+- FELOH Corpus, Oruka dossier: https://github.com/donfelohke/Black-Afrika/blob/main/docs/ORUKA-SAGE-PHILOSOPHY-AND-PHILOSOPHIC-SAGACITY-2026-11-20.md
+- FELOH Corpus, evidence and source catalogue: https://github.com/donfelohke/Black-Afrika/blob/main/docs/research-briefs/before-africa-source-catalogue-2026-11.md
 
 **Boundary:** IKAI owns reflective-computing and knowledge-governance interpretation; the Corpus owns the shared historical framework. No product, field interview or deployment is claimed.
