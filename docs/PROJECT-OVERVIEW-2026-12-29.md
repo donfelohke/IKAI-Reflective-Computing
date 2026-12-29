@@ -32,11 +32,11 @@ Mark work as conceptual research, literature review, architecture proposal, benc
 WARENA owns systems engineering and reproducible infrastructure. NAKEBUSEN provides enterprise context but is not a research test subject by default. GENJE owns creative expression. FELOH Corpus maintains shared research governance. Gallery governs asset rights, consent and publication approval.
 
 ## Start here
-- [Documentation index](docs/README.md)
-- [Knowledge base index](docs/knowledge-base-index.md)
-- [Research protocol](docs/RESEARCH-PROTOCOL.md)
-- [Research agenda](docs/research-agenda.md)
-- [Compute Mirror master dossier](docs/IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md)
+- [Documentation index](README.md)
+- [Knowledge base index](knowledge-base-index.md)
+- [Research protocol](RESEARCH-PROTOCOL.md)
+- [Research agenda](research-agenda.md)
+- [Compute Mirror master dossier](IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md)
 
 ## Canonical GitHub discovery metadata
 
