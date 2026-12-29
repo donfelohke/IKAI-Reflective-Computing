@@ -2,7 +2,7 @@
 
 # IKAI — Ecosystem Alignment Update
 
-**Date:** 2026-11-24 · **Domain:** MIRROR · **Status:** Research / work in progress unless a specific record proves a later maturity state.
+**Date:** 2026-11-24 · **Historical domain label:** MIRROR · **Status:** Historical research / work in progress unless a specific record proves a later maturity state.
 
 ## Identity and purpose
 
@@ -29,16 +29,16 @@ WARENA may provide systems engineering and infrastructure. IKAI retains ownershi
 ## Ecosystem boundaries
 
 - FELOH Corpus owns shared canon, terminology, evidence and provenance.
-- NAKEBUSEN is the ROOT practice and sole live commercial transaction interface; IKAI is not a salon feature or booking product.
-- WARENA is CAPABILITY engineering, not the owner of IKAI's research questions or participant policy.
-- GENJE is independent creative expression and may contribute movement research under explicit participant control.
+- At the time of this snapshot, NAKEBUSEN was described using the ROOT functional label. Current identity: **GRACE · NAKEBUSEN**; NAKEBUSEN remains the sole live commercial transaction interface. IKAI is not a salon feature or booking product.
+- At the time of this snapshot, WARENA was described using the CAPABILITY functional label. Current identity: **GRIT · WARENA**; WARENA does not own IKAI's research questions or participant policy.
+- At the time of this snapshot, GENJE was described using the EXPRESSION functional label. Current identity: **GLORY · GENJE**; GENJE remains an independent creative practice and may contribute movement research under explicit participant control.
 - Gallery owns asset-level rights, consent and approval records.
 
 > **FELOH** — Authorship · Intellectual work · Creative direction  
-**NAKEBUSEN** — Beauty · Heritage · Craft · Enterprise  
+**NAKEBUSEN · GRACE** — Beauty · Heritage · Craft · Enterprise  
 **IKAI** — Reflective computing · Perception · Memory · Human experience  
-**WARENA** — Libre technology · Infrastructure · Systems engineering · Digital sovereignty  
-**GENJE** — Music · Movement · Performance · Creative expression
+**WARENA · GRIT** — Libre technology · Infrastructure · Systems engineering · Digital sovereignty  
+**GENJE · GLORY** — Music · Movement · Performance · Creative expression
 
 ## Next documentation priorities
 
