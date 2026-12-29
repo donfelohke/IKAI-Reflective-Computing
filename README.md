@@ -8,6 +8,8 @@
 **Identity boundary:** The repository slug is IKAI-Reflective-Computing. IKAI is the research identity, not a repository alias.
 <!-- End canonical repository identity -->
 
+**GitHub About (canonical):** Researching mirror-computers, optical systems, embedded computing, computer vision and human-centred environments. Powered by WARENA · NAKEBUSEN.
+
 Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
 
 **A mirror, not a judge.**  
