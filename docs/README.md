@@ -102,9 +102,9 @@ The FELOH Corpus owns the shared historical framework; IKAI owns only its reflec
 The repositories have distinct authority and responsibilities; IKAI integrates research across practices without becoming a separate business or transaction channel.
 
 - [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared canon, governance, evidence and provenance.
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — ROOT enterprise and sole transaction interface.
-- [WARENA](https://github.com/donfelohke/WARENA-Digital) — CAPABILITY infrastructure and systems engineering.
-- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — EXPRESSION and embodied creative practice.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — **GRACE**; loc-care enterprise and sole transaction interface. ROOT is a functional descriptor, not a replacement identity.
+- [WARENA](https://github.com/donfelohke/WARENA-Digital) — **GRIT**; systems engineering and infrastructure. CAPABILITY is a functional descriptor, not a replacement identity.
+- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — **GLORY**; independent creative practice across sound, movement and experience. GENJE ZA WARENA is the preferred relationship expression, not a repository slug.
 
 ## Consciousness, perception and embodied experience — 2026-11-29
 
