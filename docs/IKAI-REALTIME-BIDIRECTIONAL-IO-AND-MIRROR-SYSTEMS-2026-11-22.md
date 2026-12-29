@@ -1,5 +1,7 @@
 # IKAI — Mirror Systems, Cameras, Displays and Real-Time Bidirectional I/O
 
+> **Ecosystem identity · 29 December 2026:** IKAI is reflective-computing research, not a fourth practice. The current practice triad is **GRACE · NAKEBUSEN**, **GRIT · WARENA**, and **GLORY · GENJE**. “MIRROR” describes a research theme and possible embodiment, not a replacement practice identity. **ONLY NAKEBUSEN TRANSACTS.**
+
 **Date:** 22 November 2026  
 **Owner:** IKAI / MIRROR  
 **Status:** RESEARCH / PROPOSED VALIDATION PROTOCOL  
