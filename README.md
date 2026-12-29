@@ -1,5 +1,13 @@
 # IKAI — REFLECTIVE COMPUTING
 
+
+<!-- Canonical repository identity -->
+**Canonical repository:** `donfelohke/IKAI-Reflective-Computing`  
+**Project identity:** IKAI  
+**Repository function:** Reflective-computing research and integration studies  
+**Identity boundary:** The repository slug is IKAI-Reflective-Computing. IKAI is the research identity, not a repository alias.
+<!-- End canonical repository identity -->
+
 **A mirror, not a judge.**  
 **Governing proposition:** **IKAI = NAKEBUSEN + WARENA.**  
 **Status:** RESEARCH / WORK IN PROGRESS — not a released product.
