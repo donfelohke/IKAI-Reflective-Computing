@@ -1,5 +1,7 @@
 # IKAI Compute Mirror — Camera, Projection and Calibration Dossier
 
+> **Ecosystem identity · 29 December 2026:** IKAI is reflective-computing research, not a fourth practice. The current practice triad is **GRACE · NAKEBUSEN**, **GRIT · WARENA**, and **GLORY · GENJE**. “MIRROR” describes a research theme and possible embodiment, not a replacement practice identity. **ONLY NAKEBUSEN TRANSACTS.**
+
 **Date:** 26 December 2026  
 **Status:** RESEARCH / WORK IN PROGRESS  
 **Scope:** Architecture C platform research; calibration methods may inform A/B but do not validate them.
