@@ -74,9 +74,9 @@ IKAI is not a medical device, diagnostic system, surveillance product or autonom
 
 ## Related repositories
 
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — GRACE / ROOT; sole transaction interface.
-- [WARENA](https://github.com/donfelohke/WARENA-Digital) — GRIT / CAPABILITY; systems engineering and infrastructure.
-- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — EXPRESSION; independent creative practice.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — **GRACE**; loc-care enterprise and sole transaction interface.
+- [WARENA](https://github.com/donfelohke/WARENA-Digital) — **GRIT**; systems engineering and infrastructure.
+- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — **GLORY**; independent creative practice across sound, movement and experience. GENJE ZA WARENA is the preferred relationship expression.
 - [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared governance, evidence and provenance.
 
 ---
