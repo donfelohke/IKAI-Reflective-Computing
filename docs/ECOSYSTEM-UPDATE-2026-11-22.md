@@ -1,6 +1,6 @@
 # IKAI reflective systems update — 2026-11-22
 
-**Meaning:** IKAI is a Turkana female name meaning “home.” **Principle:** a mirror, not a judge. **Status:** RESEARCH / WORK IN PROGRESS.
+**Name context:** The founder-provided Turkana naming context connects Akai, with reported spelling variants Ikai / Ekai, to “house” or “homestead.” Akai is retained as the clearest word-level gloss; the spelling variants are not assumed interchangeable, and the attribution remains unverified by independent linguistic or community review. No gendered naming rule is asserted. **Principle:** a mirror, not a judge. **Status:** RESEARCH / WORK IN PROGRESS.
 
 ## REFLECTION±
 
