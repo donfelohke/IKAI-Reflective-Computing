@@ -1,3 +1,5 @@
+> **Historical snapshot — identity metadata superseded 29 December 2026.** This 24 November record is retained for research provenance. For current repository names, the canonical GRACE · GRIT · GLORY mapping, role boundaries and verbatim About descriptions, follow the [FELOH Canonical Dictionary & Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md). The functional labels ROOT, CAPABILITY and EXPRESSION below are historical shorthand, not replacements for the current practice identities.
+
 # IKAI — Ecosystem Alignment Update
 
 **Date:** 2026-11-24 · **Domain:** MIRROR · **Status:** Research / work in progress unless a specific record proves a later maturity state.
