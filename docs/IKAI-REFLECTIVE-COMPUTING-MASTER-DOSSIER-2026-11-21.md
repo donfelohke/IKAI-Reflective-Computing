@@ -17,13 +17,15 @@ A mirror is the first physical research embodiment, not the entire category. The
 
 ## 2. Ecosystem relationship and authority
 
+**Current practice identities:** GRACE · NAKEBUSEN; GRIT · WARENA; GLORY · GENJE. In the historical functional model below, ROOT, CAPABILITY, INTEGRATION and EXPRESSION describe roles, not practice identities. The current shared architecture is three practices plus IKAI research and FELOH Corpus / Gallery governance.
+
 **Governing proposition: IKAI = NAKEBUSEN + WARENA.** This is an integration of domains and capabilities, not a merger, independent commercial venture or transaction channel.
 
-- **NAKEBUSEN — GRACE / ROOT:** human practice, craft, care, beauty, aesthetics, physical experience, practitioner expertise and participant relationships. NAKEBUSEN retains authority over its services, customers and transactions; it remains the sole commercial interface.
-- **WARENA — GRIT / CAPABILITY:** hardware, GNU/Linux, embedded systems, optics, sensing, graphics, networking, local computation, reproducibility, maintenance and systems engineering.
-- **IKAI — INTEGRATION:** research questions, integration requirements, reflective-computing concepts, experiments and evidence at the intersection of NAKEBUSEN practice and WARENA capability.
-- **GENJE ZA WARENA — EXPRESSION:** independent embodied creative practice involving music, movement, choreography and expression. GENJE may collaborate on movement research; it is not an IKAI subsystem.
-- **FELOH Corpus — AUTHORSHIP / GOVERNANCE:** shared canon, terminology, cross-domain evidence, provenance and governance.
+- **NAKEBUSEN — GRACE:** human practice, craft, care, beauty, aesthetics, physical experience, practitioner expertise and participant relationships. NAKEBUSEN retains authority over its services, customers and transactions; it remains the sole commercial interface.
+- **WARENA — GRIT:** hardware, GNU/Linux, embedded systems, optics, sensing, graphics, networking, local computation, reproducibility, maintenance and systems engineering.
+- **IKAI — REFLECTIVE-COMPUTING RESEARCH:** research questions, integration requirements, reflective-computing concepts, experiments and evidence at the intersection of NAKEBUSEN practice and WARENA capability.
+- **GENJE — GLORY:** independent embodied creative practice involving music, movement, choreography and expression. GENJE may collaborate on movement research; it is not an IKAI subsystem.
+- **FELOH Corpus — SHARED GOVERNANCE:** shared canon, terminology, cross-domain evidence, provenance and governance.
 
 Cross-repository collaboration does not transfer ownership. **ONLY NAKEBUSEN TRANSACTS.**
 
