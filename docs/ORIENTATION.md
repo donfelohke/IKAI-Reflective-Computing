@@ -15,11 +15,13 @@ IKAI researches the interface between these domains. Reflective computing and mi
 
 ## Portfolio roles and authority
 
-- **NAKEBUSEN — GRACE / ROOT:** owns its practice, services, customer relationships and commercial decisions. It remains the only commercial and transaction interface.
-- **WARENA — GRIT / CAPABILITY:** owns its infrastructure, systems engineering, technical policy and implementation capability. It does not own NAKEBUSEN's practice or participant decisions.
-- **IKAI — INTEGRATION:** owns the research questions, integration requirements, bounded interface concepts, evaluation methods and evidence in this repository.
-- **GENJE ZA WARENA — EXPRESSION:** remains an independent creative and embodied practice. It may collaborate on movement research; it is not an IKAI subsystem.
-- **FELOH — AUTHORSHIP / GOVERNANCE:** maintains research direction, shared canon, provenance and intellectual continuity.
+- **GRACE · NAKEBUSEN:** owns its loc-care practice, services, customer relationships and commercial decisions. It is the sole commercial and transaction interface.
+- **GRIT · WARENA:** owns its infrastructure, systems engineering, technical policy and implementation capability. It does not own NAKEBUSEN's practice or participant decisions.
+- **GLORY · GENJE:** owns its independent creative and embodied practice across sound, movement and experience. **GENJE ZA WARENA** is the preferred expression connecting GENJE's creative practice with WARENA's technical practice; it is not a repository slug or an IKAI subsystem.
+- **IKAI:** owns the reflective-computing research questions, integration requirements, bounded interface concepts, evaluation methods and evidence in this repository. IKAI is a research identity, not a fourth practice or commercial channel.
+- **FELOH Corpus:** governs shared canon, terminology, cross-domain evidence and provenance; F3L0H is the connecting authorship identity, not a fourth practice.
+
+ROOT, CAPABILITY, INTEGRATION and EXPRESSION may be used as functional descriptions where useful, but they do not replace the canonical GRACE · GRIT · GLORY mapping.
 
 Cross-repository collaboration does not transfer ownership. See the [convergence research programme](IKAI-NAKEBUSEN-WARENA-CONVERGENCE-RESEARCH-PROGRAMME-2026-12-24.md).
 
