@@ -5,11 +5,13 @@
 
 IKAI is the research integration of NAKEBUSEN's human practice and WARENA's sovereign technical capability. It is not an independent commercial venture, a merger, or a transaction channel.
 
-- **NAKEBUSEN — GRACE / ROOT:** human practice, craft, care, beauty, aesthetics, physical experience, practitioner expertise and participant relationships. NAKEBUSEN alone owns its services, customer relationships and transactions.
-- **WARENA — GRIT / CAPABILITY:** hardware, GNU/Linux, embedded systems, optics, sensing, graphics, networking, local computation, reproducibility, maintenance and systems engineering.
-- **IKAI — INTEGRATION:** research questions, integration requirements, reflective-computing concepts, experiments and evidence.
-- **GENJE ZA WARENA — EXPRESSION:** independent movement, choreography, music and creative practice; a collaborator where appropriate, not an IKAI subsystem.
-- **FELOH — AUTHORSHIP / GOVERNANCE:** research direction, shared canon, provenance and continuity.
+- **GRACE · NAKEBUSEN:** human practice, loc care, craft, beauty, physical experience, practitioner expertise and participant relationships. NAKEBUSEN alone owns its services, customer relationships and transactions.
+- **GRIT · WARENA:** hardware, GNU/Linux, embedded systems, optics, sensing, graphics, networking, local computation, reproducibility, maintenance and systems engineering.
+- **GLORY · GENJE:** independent creative practice across sound, movement, choreography and experience. GENJE ZA WARENA is the preferred expression connecting creative and technical practice, not a repository slug or an IKAI subsystem.
+- **IKAI:** reflective-computing research questions, integration requirements, concepts, experiments and evidence; not a fourth practice or commercial channel.
+- **FELOH Corpus:** shared canon, governance, provenance and cross-domain evidence. F3L0H is the connecting authorship identity, not a fourth practice.
+
+ROOT, CAPABILITY, INTEGRATION and EXPRESSION may describe functions in a particular system model; they do not replace the canonical GRACE · GRIT · GLORY identity mapping.
 
 The canonical relationship remains: **WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates.**
 
