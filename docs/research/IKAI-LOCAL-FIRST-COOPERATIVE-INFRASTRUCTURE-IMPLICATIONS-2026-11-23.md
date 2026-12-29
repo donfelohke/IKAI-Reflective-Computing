@@ -94,7 +94,7 @@ WARENA owns infrastructure and systems engineering. IKAI owns reflective-computi
 
 ## 8. Sources and related records
 
-- WARENA, [Cooperative Networking, Federation and Self-Hosted Services](https://github.com/donfelohke/WARENA/blob/main/docs/research/cooperative-networking-and-self-hosted-services-2026-11-23.md)
+- WARENA, [Cooperative Networking, Federation and Self-Hosted Services](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/cooperative-networking-and-self-hosted-services-2026-11-23.md)
 - GNUnet architecture: https://www.gnunet.org/en/architecture.html
 - W3C ActivityPub: https://www.w3.org/TR/activitypub/
 - Tor relay types: https://community.torproject.org/relay/types-of-relays/
