@@ -5,7 +5,7 @@
 
 ## Name and meaning
 
-IKAI is recorded using the founder-provided Turkana naming context as a **female name meaning “home.”** This attribution is the project's naming context, not a claim of completed independent lexical or community validation. Continue to seek fluent-speaker confirmation and record speaker attribution, language context, pronunciation and permission.
+The founder-provided Turkana context connects **Akai**, with **Ikai/Ekai** reported as spelling variants, to **house / homestead**. Akai is the clearest word-level gloss in the current record. The spelling relationship, pronunciation, morphology and community usage remain unvalidated. Do not assert a gendered naming rule. See the [current IKAI name and language-context note](IKAI-NAME-NOTE.md).
 
 ## Place in BLACK EXCELLENCE
 
