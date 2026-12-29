@@ -55,4 +55,4 @@ V4L2, DMA-BUF, DRM/KMS, GStreamer and PipeWire are candidate components/interfac
 
 IKAI remains **RESEARCH / WORK IN PROGRESS**. Do not claim an integrated prototype, validated sensing pipeline or released product without evidence.
 
-See the [FELOH Corpus canonical synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-CANONICAL-RESEARCH-SYNTHESIS-2026-11-27.md).
+See the [FELOH Corpus canonical synthesis](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-RESEARCH-SYNTHESIS-2026-11-27.md).
