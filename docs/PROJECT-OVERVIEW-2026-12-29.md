@@ -1,0 +1,39 @@
+# IKAI — Reflective Computing Research Overview
+
+**Role:** Reflective-computing research integrating human-centred environments, optical systems and computing.  
+**Status:** Research and work in progress; no general-purpose released IKAI product is claimed.
+
+## Purpose
+IKAI investigates computing environments in which people, physical space, reflective surfaces, optical systems and digital computation can interact in meaningful and accountable ways. Research connects mirror-computing concepts, optical input/output, embedded systems, computer vision and human-centred interfaces.
+
+IKAI is a research domain, not an independent commercial enterprise. It draws on NAKEBUSEN as a human-centred context and WARENA as an engineering capability.
+
+## Research questions
+- How can reflective surfaces function as useful interfaces without treating the human body as an unrestricted sensor source?
+- Which optical-output and mirror-display architectures are technically feasible?
+- How should physical, reflected, virtual and sensor coordinate frames be represented and calibrated?
+- What computation can remain local, inspectable and under participant control?
+- How should accessibility, consent, privacy and human agency shape interface design?
+
+## Research architecture
+The current research doctrine is passive-first and separates conventional display / reflection, optical projection or reflected output, and experimental light-in / light-out computation. Exact architectures, assumptions and proposed bench tests are documented in the master research dossier.
+
+Research areas include optical and mirror-display components, embedded compute, local processing, computer vision, spatial interfaces, coordinate-frame calibration and multimodal interaction. These are research areas, not evidence that all components have been assembled or integrated.
+
+## Participant authority and safeguards
+No face identification or biometric identity by default. No beauty scoring, attractiveness inference or covert surveillance. No public-cloud dependency as a prerequisite for core operation. Minimise collection; prefer local processing and explicit activation. Participants retain meaningful control over sensing, recording and deletion. Presence in a space is not consent.
+
+Studies involving people, identifiable data, voice, images or movement require appropriate ethics, consent, data-handling and publication review before collection or release.
+
+## Evidence and maturity
+Mark work as conceptual research, literature review, architecture proposal, bench experiment, prototype, validated subsystem or integrated system. Publish test conditions, calibration methods, datasets, limitations and reproducibility information. Do not claim a prototype, sensing pipeline or participant study without corresponding evidence.
+
+## Ecosystem interfaces
+WARENA owns systems engineering and reproducible infrastructure. NAKEBUSEN provides enterprise context but is not a research test subject by default. GENJE owns creative expression. FELOH Corpus maintains shared research governance. Gallery governs asset rights, consent and publication approval.
+
+## Start here
+- [Documentation index](docs/README.md)
+- [Knowledge base index](docs/knowledge-base-index.md)
+- [Research protocol](docs/RESEARCH-PROTOCOL.md)
+- [Research agenda](docs/research-agenda.md)
+- [Compute Mirror master dossier](docs/IKAI-COMPUTE-MIRROR-MASTER-RESEARCH-2026-12-26.md)
