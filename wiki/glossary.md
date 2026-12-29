@@ -7,7 +7,7 @@ This glossary records working terminology. A definition describes how a term is 
 
 | Term | Working definition | Status / caution |
 |---|---|---|
-| IKAI | Turkana female name meaning “home”; the project's name | Identity fact; not an acronym |
+| IKAI | Project name; founder-provided Turkana context connects Akai, with Ikai/Ekai reported as spelling variants, to house/homestead | Spelling relationship, usage and linguistic interpretation pending validation; no gendered rule asserted |
 | Reflective Compute | Functional descriptor for research into reflective interfaces and local computation | Research framing |
 | Mirror, not a judge | Governing metaphor: support reflection without classification or judgement | Governance principle |
 | Reflective computing | Integration of reflective optics, sensing, computation and output in a human-directed environment | Research concept |
