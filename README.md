@@ -79,8 +79,8 @@ The canonical cross-repository ownership map, public presentation, audience jour
 
 ## Public copy and editorial standard
 
-This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). Use research-led language that states the question, architecture, method, privacy model, validation criteria and maturity. Preserve “A mirror, not a judge”. Never imply face identification, biometric authority, diagnosis, emotion scoring, covert surveillance or product release. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
-- [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md) — shared guidance for functional eyecandy, technical proof, web journeys and evidence-based campaigns; owner-approved working standard; see the consolidated system in FELOH Corpus.
+This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). Use research-led language that states the question, architecture, method, privacy model, validation criteria and maturity. Preserve “A mirror, not a judge”. Never imply face identification, biometric authority, diagnosis, emotion scoring, covert surveillance or product release. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records.
+- [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) — shared guidance for functional eyecandy, technical proof, web journeys and evidence-based campaigns; owner-approved working standard; see the consolidated system in FELOH Corpus.
 
 ## Communication standard
 
@@ -99,7 +99,7 @@ Show research questions, architecture alternatives, experimental protocols, meas
 
 ## SHOW, DON'T TELL
 
-This repository applies **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY** under the shared [FELOH communication system](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). See the [repository-specific application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) for its audience, evidence, design and authority requirements. The governing sequence is **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**.
+This repository applies **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY** under the shared [FELOH communication system](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). See the [repository-specific application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) for its audience, evidence, design and authority requirements. The governing sequence is **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**.
 
 ## Shared communication and copy research
 
