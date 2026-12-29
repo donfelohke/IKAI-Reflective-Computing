@@ -20,15 +20,15 @@ Cross-repository naming and link authority: [Canonical Repository Identity & Ref
 
 IKAI investigates what becomes possible when NAKEBUSEN's human practice and WARENA's sovereign technical capability are brought into a deliberate, testable relationship. This is an integration of domains and capabilities—not a merger, independent business or transaction channel.
 
-**NAKEBUSEN — GRACE / ROOT** grounds the work in human practice: craft, care, beauty, aesthetics, physical experience, practitioner expertise, participant relationships and real-world needs. NAKEBUSEN remains the sole commercial and transaction interface.
+**GRACE · NAKEBUSEN** grounds the work in human practice: loc care, craft, beauty, physical experience, practitioner expertise, participant relationships and real-world needs. NAKEBUSEN remains the sole commercial and transaction interface.
 
-**WARENA — GRIT / CAPABILITY** contributes hardware, GNU/Linux, embedded systems, optics, sensing, graphics, networking, local computation, reproducibility, maintenance and systems engineering.
+**GRIT · WARENA** contributes hardware, GNU/Linux, embedded systems, optics, sensing, graphics, networking, local computation, reproducibility, maintenance and systems engineering.
 
-**IKAI — INTEGRATION** researches the interface between these domains. Reflective computing and mirror systems are important directions, but no single device defines IKAI. A mirror is one possible embodiment, not the project boundary.
+**GLORY · GENJE** is an independent creative and embodied practice across sound, movement and experience. **GENJE ZA WARENA** is the preferred expression connecting GENJE's creative practice with WARENA's technical practice; GENJE may collaborate on movement research but is not an IKAI subsystem.
 
-GENJE ZA WARENA remains an independent creative and embodied practice; it may collaborate on movement research but is not an IKAI subsystem. FELOH maintains authorship, research direction, shared canon, provenance and governance.
+**IKAI** researches reflective computing and the interface between human practice and sovereign technical capability. It is a research function, not a fourth practice, merger or commercial channel. FELOH Corpus governs shared canon, terminology, evidence and cross-domain provenance; F3L0H is the connecting authorship identity.
 
-The founder-provided Turkana naming context connects **Akai** (with reported spelling variants **Ikai / Ekai**) to “home” or “homestead”; Akai is retained as the clearest word-level gloss. These spellings are not assumed to be linguistically interchangeable, and the attribution remains unverified by independent linguistic or community review. No gendered naming rule is asserted.
+The founder-provided Turkana naming context connects **Akai** (with reported spelling variants **Ikai / Ekai**) to “house” or “homestead”; Akai is retained as the clearest word-level gloss. These spellings are not assumed to be linguistically interchangeable, and the attribution remains unverified by independent linguistic or community review. No gendered naming rule is asserted.
 
 ## Start here
 
