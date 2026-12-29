@@ -8,6 +8,8 @@
 **Identity boundary:** The repository slug is IKAI-Reflective-Computing. IKAI is the research identity, not a repository alias.
 <!-- End canonical repository identity -->
 
+Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
+
 **A mirror, not a judge.**  
 **Governing proposition:** **IKAI = NAKEBUSEN + WARENA.**  
 **Status:** RESEARCH / WORK IN PROGRESS — not a released product.
