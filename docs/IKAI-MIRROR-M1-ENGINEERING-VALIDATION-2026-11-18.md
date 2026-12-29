@@ -383,10 +383,10 @@ A successful M1 demonstrator does not establish a released IKAI product, clinica
 - [IKAI Mirror Technology & Scholarly Research (2026-11-18)](IKAI-MIRROR-TECHNOLOGY-AND-SCHOLARLY-RESEARCH-2026-11-18.md)
 - [IKAI Mirror Spatial Research (2026-11-14)](IKAI-MIRROR-SPATIAL-RESEARCH-2026-11-14.md)
 - [Voice, Smart Glasses & Distributed Reflective Computing (2026-11-18)](IKAI-VOICE-GLASSES-DISTRIBUTED-ARCHITECTURE-2026-11-18.md)
-- [WARENA IKAI MIRROR+ Compute Architecture (2026-11-14)](https://github.com/donfelohke/WARENA/blob/main/docs/IKAI-MIRROR-COMPUTE-ARCHITECTURE-2026-11-14.md)
-- [FELOH Corpus IKAI Mirror Cross-Project Alignment (2026-11-18)](https://github.com/donfelohke/feloh-corpus/blob/main/docs/IKAI-MIRROR-CROSS-PROJECT-ALIGNMENT-2026-11-18.md)
+- [WARENA IKAI MIRROR+ Compute Architecture (2026-11-14)](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/IKAI-MIRROR-COMPUTE-ARCHITECTURE-2026-11-14.md)
+- [FELOH Corpus IKAI Mirror Cross-Project Alignment (2026-11-18)](https://github.com/donfelohke/Black-Afrika/blob/main/docs/IKAI-MIRROR-CROSS-PROJECT-ALIGNMENT-2026-11-18.md)
 - [IKAI Privacy Model](privacy-model.md)
-- [WARENA Technology Constitution](https://github.com/donfelohke/WARENA/blob/main/docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md)
+- [WARENA Technology Constitution](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md)
 
 ---
 
@@ -404,4 +404,4 @@ The M1 protocol must measure the assembled optical path rather than rely on nomi
 
 Add a real-time bidirectional I/O matrix for capture cadence, capture-to-display latency, timestamp origin, clock drift, jitter, throughput, queue depth, dropped frames, command-to-visible-state delay, sustained load and device/process failure recovery. Record median, p95, p99 and maximum latency with sample counts and hardware/software revisions. No measured result is asserted by this addendum.
 
-See [IKAI Mirror Systems, Cameras, Displays and Real-Time Bidirectional I/O](IKAI-REALTIME-BIDIRECTIONAL-IO-AND-MIRROR-SYSTEMS-2026-11-22.md) and [WARENA's native display/I/O pipeline study](https://github.com/donfelohke/WARENA/blob/main/docs/REALTIME-BIDIRECTIONAL-IO-AND-DISPLAY-PIPELINES-2026-11-22.md).
+See [IKAI Mirror Systems, Cameras, Displays and Real-Time Bidirectional I/O](IKAI-REALTIME-BIDIRECTIONAL-IO-AND-MIRROR-SYSTEMS-2026-11-22.md) and [WARENA's native display/I/O pipeline study](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/REALTIME-BIDIRECTIONAL-IO-AND-DISPLAY-PIPELINES-2026-11-22.md).
