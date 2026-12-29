@@ -2,7 +2,9 @@
 
 **Date:** 2026-12-14  
 **Status:** RESEARCH / CONCEPTUAL INTERFACE SPECIFICATION  
-**Authority:** IKAI = NAKEBUSEN + WARENA. NAKEBUSEN grounds human practice, craft, participant relationships and practice requirements; it retains authority over its own services and transactions. WARENA owns technical policy and systems/device/graphics/runtime/packaging/reproducibility engineering. IKAI integrates these domains and owns this research specification, its integration questions and evaluation evidence. GENJE remains independent in movement and creative practice and may collaborate by agreement. FELOH Corpus owns shared canon, cross-domain governance and provenance.  
+**Authority:** IKAI = NAKEBUSEN + WARENA.
+
+> **Ecosystem identity · 29 December 2026:** IKAI is reflective-computing research, not a fourth practice. The current practice triad is **GRACE · NAKEBUSEN**, **GRIT · WARENA**, and **GLORY · GENJE**. “MIRROR” describes a research theme and possible embodiment, not a replacement practice identity. **ONLY NAKEBUSEN TRANSACTS.** NAKEBUSEN grounds human practice, craft, participant relationships and practice requirements; it retains authority over its own services and transactions. WARENA owns technical policy and systems/device/graphics/runtime/packaging/reproducibility engineering. IKAI integrates these domains and owns this research specification, its integration questions and evaluation evidence. GENJE remains independent in movement and creative practice and may collaborate by agreement. FELOH Corpus owns shared canon, cross-domain governance and provenance.  
 **Maturity:** Conceptual architecture only. No mirror assembly, sensor pipeline, calibration, tracking accuracy, software prototype or deployment is claimed.
 
 ## 1. Governing proposition
