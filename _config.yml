@@ -1,7 +1,7 @@
 title: IKAI — Reflective Compute
-description: Open research knowledge base for reflective computing, optical interfaces, embodied interaction and local-first systems.
+description: Researching mirror-computers, optical systems, embedded computing, computer vision and human-centred environments. Powered by WARENA · NAKEBUSEN.
 url: "https://donfelohke.github.io"
-baseurl: "/Ikai"
+baseurl: "/IKAI-Reflective-Computing"
 markdown: kramdown
 kramdown:
   input: GFM
