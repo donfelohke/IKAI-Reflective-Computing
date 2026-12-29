@@ -1,5 +1,12 @@
 # IKAI — Reflective Computing Research Overview
 
+## Canonical repository identity (verbatim)
+
+**Research & Experimentation**  
+Reflective computing, exploratory research, experimental architectures, interdisciplinary inquiry and emerging computational possibilities.
+
+This statement defines the repository's domain. Detailed scope, workstreams, implementation records and evidence below elaborate this mandate; they do not replace or broaden it.
+
 **Role:** Reflective-computing research integrating human-centred environments, optical systems and computing.  
 **Status:** Research and work in progress; no general-purpose released IKAI product is claimed.
 
