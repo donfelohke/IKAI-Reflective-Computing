@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-14  
 **Status:** RESEARCH / ARCHITECTURE EXPLORATION  
-**Authority:** IKAI specialist research; shared terms and evidence rules remain in [FELOH Corpus](https://github.com/donfelohke/feloh-corpus).  
+**Authority:** IKAI specialist research; shared terms and evidence rules remain in [FELOH Corpus](https://github.com/donfelohke/Black-Afrika).  
 **Product status:** Not a released product. No working mirror, validated sensor pipeline or deployment is claimed.
 
 ## 1. Reframe the device
