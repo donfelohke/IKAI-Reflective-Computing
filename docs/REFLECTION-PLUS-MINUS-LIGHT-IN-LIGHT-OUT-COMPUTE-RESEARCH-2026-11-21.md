@@ -717,7 +717,7 @@ Access date for web sources in this dossier: **21 November 2026**. Source descri
 - [IKAI Mirror M1 Engineering Validation Specification (2026-11-18)](IKAI-MIRROR-M1-ENGINEERING-VALIDATION-2026-11-18.md) — proposed physical optical/display validation.
 - [Camera-Screen Bidirectional ReflectiveIO](../wiki/engineering/realtime-io.md) — existing architecture note.
 - [Reflective Computing overview](../wiki/architecture/overview.md) — conceptual and system boundary.
-- [FELOH Corpus source register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/source-register.md) — shared cross-domain source intake conventions.
+- [FELOH Corpus source register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/source-register.md) — shared cross-domain source intake conventions.
 
 ## 16. Immediate next actions
 
