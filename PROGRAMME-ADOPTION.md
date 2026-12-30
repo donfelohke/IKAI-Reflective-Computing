@@ -12,6 +12,10 @@ Every experiment must state its question, intended benefit, method, inputs, data
 
 Use synthetic or non-identifying data when sufficient. Do not commit real participant data, identifiable sensor records, raw recordings, credentials or private logs. Do not send identifiable or sensitive participant material to an external AI service without documented authority and consent.
 
+## Digital sovereignty evaluation
+
+IKAI applies the Black-Afrika [GNU Philosophy & African Digital Sovereignty Research Dossier](https://github.com/donfelohke/Black-Afrika/blob/main/docs/GNU-PHILOSOPHY-AND-AFRICAN-DIGITAL-SOVEREIGNTY-RESEARCH-DOSSIER-2026-12-30.md) through the [Digital Sovereignty: Model, Data & Federated-System Evaluation Protocol](research/DIGITAL-SOVEREIGNTY-MODEL-AND-DATA-EVALUATION-PROTOCOL-2026-12-30.md). The protocol compares local-only, centralised and federated designs; records data/model rights, trust boundaries, privacy leakage, compute, energy, network and maintainability; and defaults to public or synthetic data. It does not authorise participant-data processing or imply that federation guarantees privacy or sovereignty.
+
 ## Federated intelligence
 
 Flower may be evaluated as an upstream framework. Document coordinator trust assumptions, participant selection, data custody, update leakage, poisoning, secure aggregation, differential privacy where justified, model evaluation, compute/network/energy costs and participant withdrawal. Federated learning is not itself a privacy guarantee.
