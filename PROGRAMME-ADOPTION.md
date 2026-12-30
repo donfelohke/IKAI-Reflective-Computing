@@ -48,3 +48,20 @@ The canonical first-party software baseline is **GPL-3.0-only**, subject to righ
 
 ### Research acceptance
 Each experiment must include a question, hypothesis, baseline, method, environment, code/data/model versions, metrics, threat model, limitations, reproducibility evidence and stop/withdrawal conditions.
+
+
+## Additional programme alignment · African Civilian Aerospace, Space & Autonomous Systems
+
+IKAI's bounded contribution to the [Black-Afrika civilian programme](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-civilian-aerospace-space-autonomous-systems) is research into provenance-aware geospatial interfaces, uncertainty communication, local/offline data processing, human oversight and reproducible experiments.
+
+- [Civilian autonomy experimentation boundary](docs/AFRICAN-CIVILIAN-AUTONOMY-EXPERIMENTATION-BOUNDARY-2026-12-30.md)
+- [Civilian space-data research protocol](research/AFRICAN-CIVILIAN-SPACE-DATA-RESEARCH-PROTOCOL-2026-12-30.md)
+- [Black-Afrika research baseline and country evidence](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-civilian-aerospace-space-autonomous-systems/RESEARCH-BASELINE-AND-SOURCE-REGISTER-2026-12-30.md)
+
+### Research boundary
+
+Black-Afrika retains programme-wide research and country-evidence authority; WARENA retains engineering architecture and qualification. IKAI does not authenticate national capability, certify aircraft or satellites, operate facilities, or authorise field trials.
+
+Experiments must use public, openly licensed, non-personal or synthetic data unless separate lawful, ethical and consent review authorises otherwise. Preserve source provenance, uncertainty, processing location, data rights, retention and deletion. No biometric identification, person scoring, covert surveillance, targeting, combat autonomy or weapons delivery.
+
+**Status:** Research protocol only. No experiment, dataset collection, field study, validated result or deployment is claimed.
