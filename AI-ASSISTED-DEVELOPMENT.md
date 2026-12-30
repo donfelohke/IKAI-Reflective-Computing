@@ -20,7 +20,7 @@ IKAI applies the canonical policy to reflective-compute research, interface expe
 
 This document does not change the repository software licence. IKAI has a root **GNU General Public License, Version 3** (`LICENSE` on the default branch).
 
-That root GPL-3.0 grant covers original software and documentation released under it. It does **not** automatically establish rights over third-party datasets, participant-derived material, firmware, recordings, sensor traces, vendor implementations or other separately restricted content. Those items require individual rights, consent and provenance assessment before use, redistribution or relicensing.
+The root `LICENSE` contains the GNU General Public License, Version 3 text; it does not, by itself, establish that every repository file or artefact is covered by that grant. Apply the current FELOH work-class policy: controlled first-party software is generally `GPL-3.0-only`; substantial first-party instructional/reference documentation may use `GFDL-1.3-or-later` only with an explicit notice and verified rights-holder authority. Existing grants and contributions are not retroactively changed. The applicable rights for each work depend on authorship, authority, provenance, notices and upstream terms.
 
 ## Research-code provenance and clean-room integrity
 
