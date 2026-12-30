@@ -8,6 +8,11 @@
 **Identity boundary:** The repository slug is IKAI-Reflective-Computing. IKAI is the research identity, not a repository alias.
 <!-- End canonical repository identity -->
 
+## Cross-programme contribution · Knowledge navigation research
+
+The [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md) may inform IKAI research into reflective knowledge navigation, concept relationships, provenance-aware interfaces and comparative knowledge maps. Any such work remains research/experimentation unless a separately reviewed implementation record establishes otherwise. IKAI does not authenticate historical claims, expose restricted knowledge or infer religious identity.
+
+
 **Shared subject-design standard:** [FELOH Subject Design & Knowledge Progression Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) · [Portfolio application audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md). Specialist authority and applicability boundaries remain local.
 
  
