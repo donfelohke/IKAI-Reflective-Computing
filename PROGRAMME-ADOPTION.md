@@ -18,7 +18,7 @@ Flower may be evaluated as an upstream framework. Document coordinator trust ass
 
 ## Licensing
 
-Preserve the existing GPL-3.0 LICENSE for covered original works. Select licences by artefact: GPL-3.0-or-later for original software; AGPL-3.0-or-later where network copyleft is deliberately intended; GFDL-1.3-or-later for suitable manuals; CC-BY-SA-4.0 for suitable publications; and case-specific rights instruments for datasets and model artefacts. Third-party and participant material is not relicensed by repository presence.
+**Superseded guidance:** The earlier blanket suggestion of GPL-3.0-or-later for original software is not the current default for new first-party software. Follow the Corpus [Licensing & Rights Matrix](https://github.com/donfelohke/Black-Afrika/blob/main/docs/LICENSING-AND-RIGHTS-MATRIX.md): GPL-3.0-only is the default for new first-party software; GFDL-1.3-or-later is the default for substantial manuals and instructional documentation. AGPL, publication licences, datasets, model artefacts, participant material and third-party works require distinct, explicit rights decisions. Existing grants and upstream terms must not be silently changed.
 
 ## Coding and reproducibility
 
