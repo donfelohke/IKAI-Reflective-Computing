@@ -65,3 +65,13 @@ Black-Afrika retains programme-wide research and country-evidence authority; WAR
 Experiments must use public, openly licensed, non-personal or synthetic data unless separate lawful, ethical and consent review authorises otherwise. Preserve source provenance, uncertainty, processing location, data rights, retention and deletion. No biometric identification, person scoring, covert surveillance, targeting, combat autonomy or weapons delivery.
 
 **Status:** Research protocol only. No experiment, dataset collection, field study, validated result or deployment is claimed.
+
+
+### Current programme evidence and research provenance
+
+Use Black-Afrika's current source-backed records as the programme-wide research baseline:
+- [AfSA institutional, programme and non-duplication audit](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-civilian-aerospace-space-autonomous-systems/AFSA-INSTITUTIONAL-AND-CONTINENTAL-REPORT-AUDIT-2026-12-30.md)
+- [National space law and regulatory register](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-civilian-aerospace-space-autonomous-systems/INITIAL-NATIONAL-SPACE-LAW-AND-REGULATORY-REGISTER-2026-12-30.md)
+- [Supplementary country profiles and governance findings](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-civilian-aerospace-space-autonomous-systems/SUPPLEMENTARY-COUNTRY-PROFILES-AND-GOVERNANCE-FINDINGS-2026-12-30.md)
+
+Research interfaces must preserve the distinction between source claim, legal status, programme proposal, demonstrated experiment and operational service. Geospatial datasets and derived outputs require licence, provenance, resolution, collection date, processing history, uncertainty and privacy review. No data collection or experiment is authorised by the existence of a national institution, a policy, a memorandum or a public programme description.
