@@ -9,6 +9,8 @@ The shared standard applies to substantive subject programmes within this reposi
 
 **Applied practicum:** [Compute Mirror Research Practicum](learning/COMPUTE-MIRROR-RESEARCH-PRACTICUM-2026-12-30.md) — paper-first optical/system-boundary exercises, power/data tracing, pre-registered safe tests, uncertainty and privacy review. No prototype or participant-sensing claim is made.
 
+**Digital sovereignty evaluation protocol:** [Model, Data & Federated-System Evaluation Protocol](../research/DIGITAL-SOVEREIGNTY-MODEL-AND-DATA-EVALUATION-PROTOCOL-2026-12-30.md) · [Black-Afrika research dossier](https://github.com/donfelohke/Black-Afrika/blob/main/docs/GNU-PHILOSOPHY-AND-AFRICAN-DIGITAL-SOVEREIGNTY-RESEARCH-DOSSIER-2026-12-30.md). IKAI owns experiment design, privacy analysis and evaluation; research status and data safeguards remain controlling.
+
 ## Q347 canonical identity baseline · 26 December 2026
 
 FELOH is an independently authored, African-centred body of work, intellectual identity and evolving framework connecting disciplines, people, knowledge, technologies, institutions and productive capabilities. It is not reducible to a software portfolio, startup, commercial company, research institute or collection of unrelated repositories.
