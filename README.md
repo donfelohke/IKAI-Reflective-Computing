@@ -181,6 +181,12 @@ This is the current public-facing repository identity. Older dated planning and 
 The single public founder identity is **F3L0H** · [@donfelohke](https://github.com/donfelohke) · **#HisGenjeness**. Retired aliases are not current brands or project identities. Follow the [FELOH Identity Consolidation standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md); preserve dated historical records and legal/payment names only where required.
 
 
+## Beauty · Technology · Expression programme contribution
+
+IKAI contributes bounded research and experimentation to the FELOH [Beauty · Technology · Expression integration architecture](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-BEAUTY-TECHNOLOGY-EXPRESSION-INTEGRATION-2026-12-30.md). Relevant questions may include human–tool interaction, reflective interfaces, material observation, privacy-preserving records and evaluation of assistive workflows. Every study requires a question, method, participant/data safeguards, evidence and explicit limitations.
+
+IKAI remains research / work in progress. It is not a beauty diagnostic, treatment recommender, face-recognition system, attractiveness scorer or surveillance product. Human authority, consent and data minimisation remain controlling. **ONLY NAKEBUSEN TRANSACTS commercially.**
+
 ## Licensing and copyleft
 
 See [LICENSING.md](LICENSING.md) for this repository's work-class boundaries and the [shared FELOH Libre-Source and Copyleft Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md). Do not infer that the root `LICENSE` covers every file, asset, dataset or contribution.
