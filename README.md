@@ -8,6 +8,15 @@
 **Identity boundary:** The repository slug is IKAI-Reflective-Computing. IKAI is the research identity, not a repository alias.
 <!-- End canonical repository identity -->
 
+## Cross-programme contribution · African Civilisational Knowledge
+
+IKAI's research contribution covers epistemology, knowledge provenance, multilingual cognition, reflective interfaces and carefully bounded language/interaction experiments. No profiling or cultural-authentication authority is implied.
+
+- [Research contribution and safeguards](docs/AFRICAN-CIVILISATIONAL-KNOWLEDGE-RESEARCH-CONTRIBUTION-2026-12-30.md)
+- [Canonical programme](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-civilisational-knowledge)
+
+
+
 ## Cross-programme contribution · Knowledge navigation research
 
 The [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md) may inform IKAI research into reflective knowledge navigation, concept relationships, provenance-aware interfaces and comparative knowledge maps. Any such work remains research/experimentation unless a separately reviewed implementation record establishes otherwise. IKAI does not authenticate historical claims, expose restricted knowledge or infer religious identity.
