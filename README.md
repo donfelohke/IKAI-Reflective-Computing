@@ -8,6 +8,18 @@
 **Identity boundary:** The repository slug is IKAI-Reflective-Computing. IKAI is the research identity, not a repository alias.
 <!-- End canonical repository identity -->
 
+## Cross-programme contribution · African Civilian Space Data Research
+
+IKAI's bounded contribution is research into provenance-aware geospatial interfaces, uncertainty communication, local/offline processing and human oversight. Black-Afrika owns programme-wide evidence; WARENA owns engineering qualification.
+
+- [Civilian autonomy experimentation boundary](docs/AFRICAN-CIVILIAN-AUTONOMY-EXPERIMENTATION-BOUNDARY-2026-12-30.md)
+- [Space-data research protocol](research/AFRICAN-CIVILIAN-SPACE-DATA-RESEARCH-PROTOCOL-2026-12-30.md)
+- [Canonical programme and evidence baseline](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-civilian-aerospace-space-autonomous-systems)
+
+**Status:** Proposed protocol only; no experiment, dataset processing, field study or deployment is claimed.
+
+
+
 ## Cross-programme contribution · African Civilisational Knowledge
 
 IKAI's research contribution covers epistemology, knowledge provenance, multilingual cognition, reflective interfaces and carefully bounded language/interaction experiments. No profiling or cultural-authentication authority is implied.
