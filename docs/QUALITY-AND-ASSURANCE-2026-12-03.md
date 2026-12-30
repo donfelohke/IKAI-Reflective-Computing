@@ -42,3 +42,11 @@ Public-facing copy must describe a research direction, not a purchasable product
 ## Publication boundary
 
 The static research portal and its build are separate from the engineering system. GitHub Pages deployment, if later enabled, does not establish product readiness or prototype validation.
+
+## Subject design and research progression · 30 December 2026
+
+Apply the [FELOH Subject Design & Knowledge Progression Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) to substantive IKAI learning paths, research programmes, protocols and experimental reports. Connect concepts, primary materials and datasets, tools/instruments, reproducible practice, assessment criteria, real-world application and further references.
+
+For each experiment, assessment must be defined before the run and include method, apparatus, calibration, raw observations, uncertainty, exclusions, failed runs, limitations and independent review. A proposed protocol is not an executed experiment; a source-backed method is not an IKAI result; a demonstration is not product validation. Pilot learning exercises and record learner outputs before treating a curriculum proposal as a proven learning pathway.
+
+Preserve explicit consent, participant authority, data minimisation, local processing where practical, retention/deletion controls and prohibitions on identification, beauty scoring, diagnosis, profiling and covert capture. The Corpus portfolio audit records sampled findings; IKAI remains authoritative for research protocols and experimental evidence. **ONLY NAKEBUSEN TRANSACTS.**
