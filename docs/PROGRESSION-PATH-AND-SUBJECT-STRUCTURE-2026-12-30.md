@@ -36,3 +36,7 @@ Make progression and the seven design elements explicit for IKAI research subjec
 IKAI is research and experimentation. It is not a commercial checkout, diagnostic authority or surveillance system. ONLY NAKEBUSEN TRANSACTS commercially.
 
 **IKAI · Research**
+
+## Product & market research methods
+
+[Product & Market Research Methods Practicum](learning/PRODUCT-AND-MARKET-RESEARCH-METHODS-PRACTICUM-2026-12-30.md) provides a bounded methodology for desk research, object analysis, consented observation/interviews, usability tests, market sizing and source-to-claim review. It preserves IKAI's privacy and research boundaries; no product validation or participant study is claimed.
