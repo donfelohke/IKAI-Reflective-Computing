@@ -13,3 +13,8 @@ Before proposing an experiment, document:
 Use synthetic or non-identifying data when it is sufficient. Do not add real participant data, recordings, credentials, or private logs to Git. Do not describe a prototype as validated merely because it runs. Follow [AI Assistance, Research Integrity and Participant Privacy](AI-ASSISTED-DEVELOPMENT.md); never send identifiable or sensitive participant material to an external AI service without documented authority and consent.
 
 Pull requests should include tests or inspection evidence, limitations, and a clear statement of any unverified privacy assumptions.
+
+
+## Licensing and rights review
+
+Before contributing, identify authorship, provenance and the exact rights you are authorised to grant. Follow [LICENSING.md](LICENSING.md) and the [shared FELOH copyleft policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md). Preserve upstream notices. Do not submit third-party, participant, customer, cultural or media material without the necessary rights and consent. A repository-level LICENSE is not proof that every file is covered. No blanket retroactive relicensing is authorised.
