@@ -9,6 +9,10 @@ I use IKAI to investigate reflective computing, computational mirrors, optical s
 
 IKAI is a research practice. It is not a commercial service, medical device, diagnostic authority, surveillance product or autonomous judge of a person. **ONLY NAKEBUSEN TRANSACTS.**
 
+## Governing principle
+
+**A mirror, not a judge.** IKAI supports reflection and exploration; it must not identify, rank, diagnose, covertly monitor or secretly profile people.
+
 ## Research direction
 
 The current Compute Mirror work examines passive-first operation and optical architectures, including the relationship between physical practice and optional digital computation. The research records distinguish CLASSIC operation, optional digital augmentation and a state where digital power is disconnected.
