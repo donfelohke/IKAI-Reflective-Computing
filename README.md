@@ -1,6 +1,7 @@
 # IKAI · Reflective Computing Research
 
 **Canonical repository:** `donfelohke/IKAI-Reflective-Computing`  
+**Repository function:** Reflective-computing research and experimentation  
 **Domain:** Research & Experimentation  
 **Status:** RESEARCH / WORK IN PROGRESS · NOT A RELEASED PRODUCT  
 **Founder and research direction:** F3L0H · [@donfelohke](https://github.com/donfelohke)
